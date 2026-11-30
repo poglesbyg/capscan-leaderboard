@@ -139,3 +139,5 @@
 {"name":"h2","old_version":"0.4.20","new_version":"0.4.21","checked_at":"2026-11-25T16:55:56.915023039+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"zerocopy","old_version":"0.8.65","new_version":"0.8.66","checked_at":"2026-11-26T16:34:12.796085730+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"cc","old_version":"1.11.3","new_version":"1.12.0","checked_at":"2026-11-27T16:19:34.012657588+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"windows-sys","old_version":"0.61.2","new_version":"0.101.0","checked_at":"2026-11-30T18:40:05.732254086+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"sha2","old_version":"0.11.2","new_version":"0.11.3","checked_at":"2026-11-30T18:40:19.072341781+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}

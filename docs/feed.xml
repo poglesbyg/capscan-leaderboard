@@ -4,7 +4,21 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-11-27T16:19:47.232160784+00:00</updated>
+  <updated>2026-11-30T18:40:24.700284308+00:00</updated>
+  <entry>
+    <title>sha2: 0.11.2 -&gt; 0.11.3 (none severity)</title>
+    <link href="https://crates.io/crates/sha2"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#sha2-0.11.3-2026-11-30T18:40:19.072341781+00:00</id>
+    <updated>2026-11-30T18:40:19.072341781+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>windows-sys: 0.61.2 -&gt; 0.101.0 (none severity)</title>
+    <link href="https://crates.io/crates/windows-sys"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#windows-sys-0.101.0-2026-11-30T18:40:05.732254086+00:00</id>
+    <updated>2026-11-30T18:40:05.732254086+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>cc: 1.11.3 -&gt; 1.12.0 (none severity)</title>
     <link href="https://crates.io/crates/cc"/>
@@ -339,20 +353,6 @@
     <link href="https://crates.io/crates/zerocopy"/>
     <id>https://poglesbyg.github.io/capscan-leaderboard/#zerocopy-0.8.63-2026-10-14T11:24:56.582988033+00:00</id>
     <updated>2026-10-14T11:24:56.582988033+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>rustls: 0.23.45 -&gt; 0.23.46 (none severity)</title>
-    <link href="https://crates.io/crates/rustls"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#rustls-0.23.46-2026-10-14T11:24:51.569994513+00:00</id>
-    <updated>2026-10-14T11:24:51.569994513+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>tokio: 1.53.2 -&gt; 1.53.3 (none severity)</title>
-    <link href="https://crates.io/crates/tokio"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#tokio-1.53.3-2026-10-14T11:24:49.088169891+00:00</id>
-    <updated>2026-10-14T11:24:49.088169891+00:00</updated>
     <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>
