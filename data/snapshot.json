@@ -1816,12 +1816,12 @@
     "last_checked": "2026-07-31T15:03:20.543203+00:00"
   },
   "byteorder": {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "report": {
       "name": "byteorder",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "files_scanned": 2,
-      "lines_scanned": 5567,
+      "lines_scanned": 5522,
       "dependencies": [],
       "signals": [
         {
@@ -1911,181 +1911,153 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1091,
+          "line": 1043,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1120,
+          "line": 1072,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1149,
+          "line": 1101,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1178,
+          "line": 1130,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1208,
+          "line": 1160,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1270,
+          "line": 1224,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1429,
+          "line": 1396,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1457,
+          "line": 1424,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1485,
+          "line": 1452,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1513,
+          "line": 1480,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1541,
+          "line": 1508,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1570,
+          "line": 1537,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1599,
+          "line": 1566,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1700,
+          "line": 1667,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1725,
+          "line": 1692,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1750,
+          "line": 1717,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1775,
+          "line": 1742,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 2001,
+          "line": 1968,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 2015,
+          "line": 1982,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 2105,
+          "line": 2148,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 2117,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/lib.rs",
-          "line": 2187,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/lib.rs",
-          "line": 2197,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/lib.rs",
-          "line": 2283,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/lib.rs",
-          "line": 2295,
+          "line": 2158,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-07-31T15:03:38.631057+00:00"
+    "last_checked": "2026-12-02T01:34:42.532916213+00:00"
   },
   "bytes": {
     "version": "1.12.2",
@@ -10823,12 +10795,12 @@
     "last_checked": "2026-07-31T15:02:55.449986+00:00"
   },
   "http": {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "report": {
       "name": "http",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "files_scanned": 21,
-      "lines_scanned": 14603,
+      "lines_scanned": 14923,
       "dependencies": [
         "bytes",
         "itoa"
@@ -10836,29 +10808,8 @@
       "signals": [
         {
           "kind": "UnsafeBlock",
-          "file": "src/byte_str.rs",
-          "line": 63,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
           "file": "src/status.rs",
           "line": 146,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/method.rs",
-          "line": 357,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/method.rs",
-          "line": 375,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -10879,49 +10830,42 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/uri/mod.rs",
-          "line": 840,
+          "line": 839,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/uri/mod.rs",
-          "line": 856,
+          "line": 855,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/uri/mod.rs",
-          "line": 873,
+          "line": 872,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/uri/authority.rs",
-          "line": 469,
+          "line": 468,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/header/value.rs",
-          "line": 255,
+          "file": "src/method.rs",
+          "line": 357,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/header/value.rs",
-          "line": 374,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/header/value.rs",
-          "line": 385,
+          "file": "src/method.rs",
+          "line": 375,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -10935,168 +10879,112 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/header/name.rs",
-          "line": 1123,
+          "line": 1129,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/name.rs",
-          "line": 1144,
+          "line": 1150,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/name.rs",
-          "line": 1177,
+          "line": 1183,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/name.rs",
-          "line": 1192,
+          "line": 1198,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/name.rs",
-          "line": 1538,
+          "line": 1544,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/name.rs",
-          "line": 1556,
+          "line": 1562,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/name.rs",
-          "line": 1636,
+          "line": 1642,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeFn",
           "file": "src/header/name.rs",
-          "line": 1643,
+          "line": 1649,
           "detail": "slice_assume_init",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/name.rs",
-          "line": 1698,
+          "line": 1725,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 1094,
+          "line": 1152,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeImpl",
           "file": "src/header/map.rs",
-          "line": 2373,
+          "line": 2525,
           "detail": "Iter < 'a , T >",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeImpl",
           "file": "src/header/map.rs",
-          "line": 2374,
+          "line": 2526,
           "detail": "Iter < 'a , T >",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 2394,
+          "line": 2546,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 2399,
+          "line": 2551,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 2403,
+          "line": 2555,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 2414,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/header/map.rs",
-          "line": 2417,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/header/map.rs",
-          "line": 2425,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/header/map.rs",
-          "line": 2441,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/header/map.rs",
-          "line": 2441,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/header/map.rs",
-          "line": 2458,
-          "detail": "IterMut < 'a , T >",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/header/map.rs",
-          "line": 2459,
-          "detail": "IterMut < 'a , T >",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/header/map.rs",
-          "line": 2532,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/header/map.rs",
-          "line": 2550,
+          "line": 2566,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -11108,155 +10996,239 @@
           "scope": "shipped"
         },
         {
+          "kind": "UnsafeBlock",
+          "file": "src/header/map.rs",
+          "line": 2577,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/header/map.rs",
+          "line": 2593,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/header/map.rs",
+          "line": 2593,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
           "kind": "UnsafeImpl",
           "file": "src/header/map.rs",
-          "line": 2582,
+          "line": 2614,
+          "detail": "IterMut < 'a , T >",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/header/map.rs",
+          "line": 2615,
+          "detail": "IterMut < 'a , T >",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/header/map.rs",
+          "line": 2688,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/header/map.rs",
+          "line": 2706,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/header/map.rs",
+          "line": 2725,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/header/map.rs",
+          "line": 2738,
           "detail": "Drain < 'a , T >",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeImpl",
           "file": "src/header/map.rs",
-          "line": 2583,
+          "line": 2739,
           "detail": "Drain < 'a , T >",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3064,
+          "line": 3220,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3074,
+          "line": 3230,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3084,
+          "line": 3240,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3089,
+          "line": 3245,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3096,
+          "line": 3252,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3104,
+          "line": 3260,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3117,
+          "line": 3273,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3125,
+          "line": 3281,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3130,
+          "line": 3286,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3137,
+          "line": 3293,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3145,
+          "line": 3301,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeImpl",
           "file": "src/header/map.rs",
-          "line": 3154,
+          "line": 3310,
           "detail": "ValueIterMut < 'a , T >",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeImpl",
           "file": "src/header/map.rs",
-          "line": 3155,
+          "line": 3311,
           "detail": "ValueIterMut < 'a , T >",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3169,
+          "line": 3325,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3202,
+          "line": 3358,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeImpl",
           "file": "src/header/map.rs",
-          "line": 3584,
+          "line": 3742,
           "detail": "ValueDrain < 'a , T >",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeImpl",
           "file": "src/header/map.rs",
-          "line": 3585,
+          "line": 3743,
           "detail": "ValueDrain < 'a , T >",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3601,
+          "line": 3759,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/header/map.rs",
-          "line": 3607,
+          "line": 3765,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/header/value.rs",
+          "line": 260,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/header/value.rs",
+          "line": 379,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/header/value.rs",
+          "line": 390,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/byte_str.rs",
+          "line": 63,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-07-31T15:03:20.974948+00:00"
+    "last_checked": "2026-12-02T01:34:34.548165942+00:00"
   },
   "http-body": {
     "version": "1.1.0",

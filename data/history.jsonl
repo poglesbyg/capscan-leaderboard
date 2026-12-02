@@ -141,3 +141,5 @@
 {"name":"cc","old_version":"1.11.3","new_version":"1.12.0","checked_at":"2026-11-27T16:19:34.012657588+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"windows-sys","old_version":"0.61.2","new_version":"0.101.0","checked_at":"2026-11-30T18:40:05.732254086+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"sha2","old_version":"0.11.2","new_version":"0.11.3","checked_at":"2026-11-30T18:40:19.072341781+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"http","old_version":"1.5.0","new_version":"1.6.0","checked_at":"2026-12-02T01:34:34.548159883+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"byteorder","old_version":"1.5.0","new_version":"1.5.1","checked_at":"2026-12-02T01:34:42.532908932+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
