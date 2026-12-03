@@ -83949,31 +83949,38 @@
     "last_checked": "2026-07-31T15:03:29.617411+00:00"
   },
   "pin-project-lite": {
-    "version": "0.2.18",
+    "version": "0.2.19",
     "report": {
       "name": "pin-project-lite",
-      "version": "0.2.18",
+      "version": "0.2.19",
       "files_scanned": 1,
-      "lines_scanned": 1772,
+      "lines_scanned": 1846,
       "dependencies": [],
       "signals": [
         {
+          "kind": "UnsafeImpl",
+          "file": "src/lib.rs",
+          "line": 1758,
+          "detail": "()",
+          "scope": "shipped"
+        },
+        {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1744,
+          "line": 1818,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 1767,
+          "line": 1841,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-11-20T15:02:37.152601538+00:00"
+    "last_checked": "2026-12-03T06:32:32.360281850+00:00"
   },
   "ppv-lite86": {
     "version": "0.2.21",
@@ -96301,12 +96308,12 @@
     "last_checked": "2026-10-27T11:46:56.469007690+00:00"
   },
   "rustls": {
-    "version": "0.23.46",
+    "version": "0.23.47",
     "report": {
       "name": "rustls",
-      "version": "0.23.46",
+      "version": "0.23.47",
       "files_scanned": 108,
-      "lines_scanned": 49221,
+      "lines_scanned": 49337,
       "dependencies": [
         "aws-lc-rs",
         "brotli",
@@ -96397,6 +96404,62 @@
           "kind": "BuildTimeMacro",
           "file": "src/server/test.rs",
           "line": 520,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/msgs/handshake_test.rs",
+          "line": 738,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/msgs/mod.rs",
+          "line": 62,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/msgs/deframer/mod.rs",
+          "line": 171,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/msgs/deframer/mod.rs",
+          "line": 183,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/msgs/deframer/mod.rs",
+          "line": 193,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/msgs/deframer/mod.rs",
+          "line": 203,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/msgs/deframer/mod.rs",
+          "line": 213,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/msgs/deframer/handshake.rs",
+          "line": 482,
           "detail": "include_bytes",
           "scope": "shipped"
         },
@@ -96600,6 +96663,69 @@
           "kind": "BuildTimeMacro",
           "file": "src/verifybench.rs",
           "line": 191,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/key_log_file.rs",
+          "line": 30,
+          "detail": "OpenOptions::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "src/key_log_file.rs",
+          "line": 94,
+          "detail": "var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/key_log_file.rs",
+          "line": 183,
+          "detail": "fs::remove_file",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/key_log_file.rs",
+          "line": 193,
+          "detail": "fs::remove_file",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/client/test.rs",
+          "line": 536,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/client/test.rs",
+          "line": 766,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/crypto/tls12.rs",
+          "line": 102,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/crypto/tls12.rs",
+          "line": 120,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/crypto/tls12.rs",
+          "line": 138,
           "detail": "include_bytes",
           "scope": "shipped"
         },
@@ -96933,125 +97059,6 @@
           "scope": "shipped"
         },
         {
-          "kind": "BuildTimeMacro",
-          "file": "src/crypto/tls12.rs",
-          "line": 102,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/crypto/tls12.rs",
-          "line": 120,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/crypto/tls12.rs",
-          "line": 138,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/client/test.rs",
-          "line": 536,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/client/test.rs",
-          "line": 766,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/key_log_file.rs",
-          "line": 30,
-          "detail": "OpenOptions::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "EnvRead",
-          "file": "src/key_log_file.rs",
-          "line": 94,
-          "detail": "var_os",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/key_log_file.rs",
-          "line": 183,
-          "detail": "fs::remove_file",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/key_log_file.rs",
-          "line": 193,
-          "detail": "fs::remove_file",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/msgs/deframer/handshake.rs",
-          "line": 482,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/msgs/deframer/mod.rs",
-          "line": 171,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/msgs/deframer/mod.rs",
-          "line": 183,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/msgs/deframer/mod.rs",
-          "line": 193,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/msgs/deframer/mod.rs",
-          "line": 203,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/msgs/deframer/mod.rs",
-          "line": 213,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/msgs/handshake_test.rs",
-          "line": 738,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/msgs/mod.rs",
-          "line": 62,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
           "kind": "BuildScript",
           "file": "build.rs",
           "line": 0,
@@ -97060,7 +97067,7 @@
         }
       ]
     },
-    "last_checked": "2026-10-14T11:24:51.570003881+00:00"
+    "last_checked": "2026-12-03T06:32:35.008677561+00:00"
   },
   "ryu": {
     "version": "1.0.23",

@@ -143,3 +143,5 @@
 {"name":"sha2","old_version":"0.11.2","new_version":"0.11.3","checked_at":"2026-11-30T18:40:19.072341781+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"http","old_version":"1.5.0","new_version":"1.6.0","checked_at":"2026-12-02T01:34:34.548159883+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"byteorder","old_version":"1.5.0","new_version":"1.5.1","checked_at":"2026-12-02T01:34:42.532908932+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"pin-project-lite","old_version":"0.2.18","new_version":"0.2.19","checked_at":"2026-12-03T06:32:32.360278534+00:00","worst_severity":"high","added_signals":1,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"rustls","old_version":"0.23.46","new_version":"0.23.47","checked_at":"2026-12-03T06:32:35.008665850+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
