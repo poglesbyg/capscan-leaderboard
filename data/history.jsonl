@@ -147,3 +147,4 @@
 {"name":"rustls","old_version":"0.23.46","new_version":"0.23.47","checked_at":"2026-12-03T06:32:35.008665850+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"cc","old_version":"1.12.0","new_version":"1.13.0","checked_at":"2026-12-04T14:29:27.165182502+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"rustls","old_version":"0.23.47","new_version":"0.23.48","checked_at":"2026-12-04T14:29:32.828695096+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"memchr","old_version":"2.8.3","new_version":"2.8.4","checked_at":"2026-12-06T15:23:19.561905074+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}

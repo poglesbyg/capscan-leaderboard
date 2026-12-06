@@ -79411,12 +79411,12 @@
     "last_checked": "2026-10-31T11:51:42.759878989+00:00"
   },
   "memchr": {
-    "version": "2.8.3",
+    "version": "2.8.4",
     "report": {
       "name": "memchr",
-      "version": "2.8.3",
+      "version": "2.8.4",
       "files_scanned": 45,
-      "lines_scanned": 15824,
+      "lines_scanned": 15859,
       "dependencies": [
         "core",
         "log"
@@ -79525,6 +79525,517 @@
           "file": "src/memmem/searcher.rs",
           "line": 847,
           "detail": "prefilter_kind_neon",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 30,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 62,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 95,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 128,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 166,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 204,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 316,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 331,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 347,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 394,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 411,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 469,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/memchr.rs",
+          "line": 488,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/memchr.rs",
+          "line": 498,
+          "detail": "memchr_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/memchr.rs",
+          "line": 535,
+          "detail": "memrchr_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/memchr.rs",
+          "line": 568,
+          "detail": "memchr2_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/memchr.rs",
+          "line": 603,
+          "detail": "memrchr2_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/memchr.rs",
+          "line": 640,
+          "detail": "memchr3_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/memchr.rs",
+          "line": 682,
+          "detail": "memrchr3_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/memchr.rs",
+          "line": 724,
+          "detail": "count_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/generic/packedpair.rs",
+          "line": 302,
+          "detail": "matched",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/arch/generic/memchr.rs",
+          "line": 1017,
+          "detail": "Iter < 'h >",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/arch/generic/memchr.rs",
+          "line": 1022,
+          "detail": "Iter < 'h >",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/generic/memchr.rs",
+          "line": 1108,
+          "detail": "search_slice_with_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/generic/memchr.rs",
+          "line": 1144,
+          "detail": "fwd_byte_by_byte",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/generic/memchr.rs",
+          "line": 1170,
+          "detail": "rev_byte_by_byte",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/generic/memchr.rs",
+          "line": 1197,
+          "detail": "count_byte_by_byte",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/rabinkarp.rs",
+          "line": 112,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/rabinkarp.rs",
+          "line": 210,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/all/rabinkarp.rs",
+          "line": 350,
+          "detail": "is_equal_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/mod.rs",
+          "line": 72,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/all/mod.rs",
+          "line": 75,
+          "detail": "is_equal_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 68,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 84,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 96,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 318,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 326,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 342,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 390,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 406,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 583,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 598,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 654,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 670,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 851,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/all/memchr.rs",
+          "line": 866,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/aarch64/memchr.rs",
+          "line": 35,
+          "detail": "memchr_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/aarch64/memchr.rs",
+          "line": 49,
+          "detail": "memrchr_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/aarch64/memchr.rs",
+          "line": 63,
+          "detail": "memchr2_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/aarch64/memchr.rs",
+          "line": 78,
+          "detail": "memrchr2_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/aarch64/memchr.rs",
+          "line": 93,
+          "detail": "memchr3_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/aarch64/memchr.rs",
+          "line": 109,
+          "detail": "memrchr3_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/arch/aarch64/memchr.rs",
+          "line": 125,
+          "detail": "count_raw",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/packedpair.rs",
+          "line": 58,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/packedpair.rs",
+          "line": 109,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/packedpair.rs",
+          "line": 120,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 43,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 97,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 113,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 125,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 353,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 361,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 377,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 403,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 457,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 473,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 644,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 659,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 685,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 743,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 759,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 934,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/arch/aarch64/neon/memchr.rs",
+          "line": 949,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
@@ -79718,373 +80229,142 @@
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/all/mod.rs",
-          "line": 72,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/all/mod.rs",
-          "line": 75,
-          "detail": "is_equal_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/rabinkarp.rs",
-          "line": 112,
+          "file": "src/arch/x86_64/sse2/packedpair.rs",
+          "line": 51,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/all/rabinkarp.rs",
-          "line": 210,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/all/rabinkarp.rs",
-          "line": 350,
-          "detail": "is_equal_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 68,
+          "file": "src/arch/x86_64/sse2/packedpair.rs",
+          "line": 102,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 84,
+          "file": "src/arch/x86_64/sse2/packedpair.rs",
+          "line": 116,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 96,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 318,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 326,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 342,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 390,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 406,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 583,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 598,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 654,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 670,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 851,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/all/memchr.rs",
-          "line": 866,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/generic/packedpair.rs",
-          "line": 302,
-          "detail": "matched",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/arch/generic/memchr.rs",
-          "line": 1017,
-          "detail": "Iter < 'h >",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/arch/generic/memchr.rs",
-          "line": 1022,
-          "detail": "Iter < 'h >",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/generic/memchr.rs",
-          "line": 1108,
-          "detail": "search_slice_with_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/generic/memchr.rs",
-          "line": 1144,
-          "detail": "fwd_byte_by_byte",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/generic/memchr.rs",
-          "line": 1170,
-          "detail": "rev_byte_by_byte",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/generic/memchr.rs",
-          "line": 1197,
-          "detail": "count_byte_by_byte",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/packedpair.rs",
-          "line": 58,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/packedpair.rs",
-          "line": 109,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/packedpair.rs",
-          "line": 120,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
+          "file": "src/arch/x86_64/sse2/memchr.rs",
           "line": 43,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
+          "file": "src/arch/x86_64/sse2/memchr.rs",
           "line": 97,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
+          "file": "src/arch/x86_64/sse2/memchr.rs",
           "line": 113,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
+          "file": "src/arch/x86_64/sse2/memchr.rs",
           "line": 125,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 353,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 369,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 361,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
+          "file": "src/arch/x86_64/sse2/memchr.rs",
           "line": 377,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 403,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 393,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 457,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 419,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
+          "file": "src/arch/x86_64/sse2/memchr.rs",
           "line": 473,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 644,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 489,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 659,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 675,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 685,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 690,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 743,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 716,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 759,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 774,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 934,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 790,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/arch/aarch64/neon/memchr.rs",
-          "line": 949,
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 980,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeFn",
-          "file": "src/arch/aarch64/memchr.rs",
-          "line": 35,
-          "detail": "memchr_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/aarch64/memchr.rs",
-          "line": 49,
-          "detail": "memrchr_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/aarch64/memchr.rs",
-          "line": 63,
-          "detail": "memchr2_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/aarch64/memchr.rs",
-          "line": 78,
-          "detail": "memrchr2_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/aarch64/memchr.rs",
-          "line": 93,
-          "detail": "memchr3_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/aarch64/memchr.rs",
-          "line": 109,
-          "detail": "memrchr3_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/arch/aarch64/memchr.rs",
-          "line": 125,
-          "detail": "count_raw",
+          "kind": "UnsafeBlock",
+          "file": "src/arch/x86_64/sse2/memchr.rs",
+          "line": 995,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
@@ -80228,146 +80508,6 @@
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/packedpair.rs",
-          "line": 51,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/packedpair.rs",
-          "line": 102,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/packedpair.rs",
-          "line": 116,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 43,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 97,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 113,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 125,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 369,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 377,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 393,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 419,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 473,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 489,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 675,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 690,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 716,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 774,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 790,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 980,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/arch/x86_64/sse2/memchr.rs",
-          "line": 995,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
           "kind": "UnsafeFn",
           "file": "src/arch/x86_64/memchr.rs",
           "line": 168,
@@ -80415,150 +80555,10 @@
           "line": 318,
           "detail": "count_raw",
           "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 30,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 62,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 95,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 128,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 166,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 204,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 316,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 331,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 347,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 394,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 411,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 469,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/memchr.rs",
-          "line": 488,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/memchr.rs",
-          "line": 498,
-          "detail": "memchr_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/memchr.rs",
-          "line": 535,
-          "detail": "memrchr_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/memchr.rs",
-          "line": 568,
-          "detail": "memchr2_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/memchr.rs",
-          "line": 603,
-          "detail": "memrchr2_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/memchr.rs",
-          "line": 640,
-          "detail": "memchr3_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/memchr.rs",
-          "line": 682,
-          "detail": "memrchr3_raw",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/memchr.rs",
-          "line": 724,
-          "detail": "count_raw",
-          "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-07-31T15:02:53.230494+00:00"
+    "last_checked": "2026-12-06T15:23:19.561912616+00:00"
   },
   "miniz_oxide": {
     "version": "0.9.1",

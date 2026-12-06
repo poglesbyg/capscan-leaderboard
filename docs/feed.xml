@@ -4,7 +4,14 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-04T14:29:36.777682969+00:00</updated>
+  <updated>2026-12-06T15:23:31.405331408+00:00</updated>
+  <entry>
+    <title>memchr: 2.8.3 -&gt; 2.8.4 (none severity)</title>
+    <link href="https://crates.io/crates/memchr"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#memchr-2.8.4-2026-12-06T15:23:19.561905074+00:00</id>
+    <updated>2026-12-06T15:23:19.561905074+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>rustls: 0.23.47 -&gt; 0.23.48 (none severity)</title>
     <link href="https://crates.io/crates/rustls"/>
@@ -347,12 +354,5 @@
     <id>https://poglesbyg.github.io/capscan-leaderboard/#tokio-1.54.1-2026-10-22T11:21:52.306384583+00:00</id>
     <updated>2026-10-22T11:21:52.306384583+00:00</updated>
     <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>lock_api: 0.4.14 -&gt; 0.5.0 (high severity)</title>
-    <link href="https://crates.io/crates/lock_api"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#lock_api-0.5.0-2026-10-21T11:22:30.303655626+00:00</id>
-    <updated>2026-10-21T11:22:30.303655626+00:00</updated>
-    <summary>+2 / -3 signal(s). Worst new severity: high.</summary>
   </entry>
 </feed>
