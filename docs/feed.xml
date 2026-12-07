@@ -4,7 +4,35 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-06T15:23:31.405331408+00:00</updated>
+  <updated>2026-12-07T18:45:25.413281572+00:00</updated>
+  <entry>
+    <title>hyper: 1.13.0 -&gt; 1.13.1 (none severity)</title>
+    <link href="https://crates.io/crates/hyper"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#hyper-1.13.1-2026-12-07T18:45:20.733516965+00:00</id>
+    <updated>2026-12-07T18:45:20.733516965+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>block-buffer: 0.12.1 -&gt; 0.12.2 (none severity)</title>
+    <link href="https://crates.io/crates/block-buffer"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#block-buffer-0.12.2-2026-12-07T18:45:19.022241224+00:00</id>
+    <updated>2026-12-07T18:45:19.022241224+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>serde_json: 1.0.154 -&gt; 1.0.157 (medium severity)</title>
+    <link href="https://crates.io/crates/serde_json"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#serde_json-1.0.157-2026-12-07T18:45:15.054457855+00:00</id>
+    <updated>2026-12-07T18:45:15.054457855+00:00</updated>
+    <summary>+3 / -0 signal(s). Worst new severity: medium.</summary>
+  </entry>
+  <entry>
+    <title>getrandom: 0.4.3 -&gt; 0.4.4 (none severity)</title>
+    <link href="https://crates.io/crates/getrandom"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#getrandom-0.4.4-2026-12-07T18:45:11.769131342+00:00</id>
+    <updated>2026-12-07T18:45:11.769131342+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>memchr: 2.8.3 -&gt; 2.8.4 (none severity)</title>
     <link href="https://crates.io/crates/memchr"/>
@@ -325,34 +353,6 @@
     <link href="https://crates.io/crates/unicode-width"/>
     <id>https://poglesbyg.github.io/capscan-leaderboard/#unicode-width-0.2.3-2026-10-28T12:20:25.163180170+00:00</id>
     <updated>2026-10-28T12:20:25.163180170+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>rustix: 1.1.5 -&gt; 1.1.6 (none severity)</title>
-    <link href="https://crates.io/crates/rustix"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#rustix-1.1.6-2026-10-27T11:46:56.468978967+00:00</id>
-    <updated>2026-10-27T11:46:56.468978967+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>smallvec: 1.16.3 -&gt; 1.16.4 (none severity)</title>
-    <link href="https://crates.io/crates/smallvec"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#smallvec-1.16.4-2026-10-24T10:30:32.304936301+00:00</id>
-    <updated>2026-10-24T10:30:32.304936301+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>cc: 1.9.0 -&gt; 1.10.0 (medium severity)</title>
-    <link href="https://crates.io/crates/cc"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#cc-1.10.0-2026-10-23T11:12:13.775791274+00:00</id>
-    <updated>2026-10-23T11:12:13.775791274+00:00</updated>
-    <summary>+1 / -0 signal(s). Worst new severity: medium.</summary>
-  </entry>
-  <entry>
-    <title>tokio: 1.54.0 -&gt; 1.54.1 (none severity)</title>
-    <link href="https://crates.io/crates/tokio"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#tokio-1.54.1-2026-10-22T11:21:52.306384583+00:00</id>
-    <updated>2026-10-22T11:21:52.306384583+00:00</updated>
     <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>

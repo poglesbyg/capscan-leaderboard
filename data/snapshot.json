@@ -1674,31 +1674,17 @@
     "last_checked": "2026-09-10T10:52:38.273687133+00:00"
   },
   "block-buffer": {
-    "version": "0.12.1",
+    "version": "0.12.2",
     "report": {
       "name": "block-buffer",
-      "version": "0.12.1",
+      "version": "0.12.2",
       "files_scanned": 3,
-      "lines_scanned": 756,
+      "lines_scanned": 758,
       "dependencies": [
         "hybrid-array",
         "zeroize"
       ],
       "signals": [
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/sealed.rs",
-          "line": 41,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/sealed.rs",
-          "line": 53,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
@@ -1744,42 +1730,63 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 241,
+          "line": 239,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 253,
+          "line": 243,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 266,
+          "line": 255,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 305,
+          "line": 268,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 353,
+          "line": 307,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/lib.rs",
-          "line": 386,
+          "line": 355,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/lib.rs",
+          "line": 388,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/sealed.rs",
+          "line": 41,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/sealed.rs",
+          "line": 53,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -1813,7 +1820,7 @@
         }
       ]
     },
-    "last_checked": "2026-07-31T15:03:20.543203+00:00"
+    "last_checked": "2026-12-07T18:45:19.022246829+00:00"
   },
   "byteorder": {
     "version": "1.5.1",
@@ -7613,22 +7620,645 @@
     "last_checked": "2026-08-14T07:27:41.371512595+00:00"
   },
   "getrandom": {
-    "version": "0.4.3",
+    "version": "0.4.4",
     "report": {
       "name": "getrandom",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "files_scanned": 36,
-      "lines_scanned": 2593,
+      "lines_scanned": 2618,
       "dependencies": [
         "cfg-if",
         "rand_core"
       ],
       "signals": [
         {
-          "kind": "EnvRead",
-          "file": "build.rs",
+          "kind": "BuildTimeMacro",
+          "file": "src/lib.rs",
+          "line": 10,
+          "detail": "include_str",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/lib.rs",
+          "line": 92,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/lib.rs",
+          "line": 124,
+          "detail": "extern \"C\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/lib.rs",
+          "line": 131,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/utils/sys_fill_exact.rs",
+          "line": 24,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/utils/get_errno.rs",
+          "line": 28,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/utils/sanitizer.rs",
+          "line": 3,
+          "detail": "unpoison",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/error.rs",
+          "line": 154,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/error.rs",
+          "line": 161,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/wasi_p1.rs",
+          "line": 9,
+          "detail": "extern \"C\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/wasi_p1.rs",
+          "line": 25,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 17,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 24,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 28,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 28,
+          "detail": "transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 33,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 33,
+          "detail": "transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 35,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 81,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 81,
+          "detail": "transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_android_with_fallback.rs",
+          "line": 82,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/use_file.rs",
+          "line": 48,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/use_file.rs",
+          "line": 56,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/use_file.rs",
+          "line": 130,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/use_file.rs",
+          "line": 149,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/use_file.rs",
+          "line": 163,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/use_file.rs",
+          "line": 205,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/use_file.rs",
+          "line": 219,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/wasi_p2_3.rs",
+          "line": 17,
+          "detail": "extern \"C\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/wasi_p2_3.rs",
+          "line": 44,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/wasi_p2_3.rs",
+          "line": 54,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/wasi_p2_3.rs",
+          "line": 66,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/backends/linux_raw.rs",
+          "line": 11,
+          "detail": "getrandom_syscall",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_raw.rs",
+          "line": 151,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/linux_raw.rs",
+          "line": 156,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/apple.rs",
+          "line": 10,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/esp_idf.rs",
           "line": 7,
-          "detail": "std::env::var",
+          "detail": "extern \"C\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/esp_idf.rs",
+          "line": 18,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rdrand.rs",
+          "line": 39,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rdrand.rs",
+          "line": 80,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rdrand.rs",
+          "line": 85,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rdrand.rs",
+          "line": 112,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rdrand.rs",
+          "line": 175,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rdrand.rs",
+          "line": 184,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rdrand.rs",
+          "line": 193,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/backends/netbsd.rs",
+          "line": 19,
+          "detail": "polyfill_using_kern_arand",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/netbsd.rs",
+          "line": 32,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/netbsd.rs",
+          "line": 47,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/netbsd.rs",
+          "line": 55,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/netbsd.rs",
+          "line": 66,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/backends/netbsd.rs",
+          "line": 66,
+          "detail": "mem::transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/netbsd.rs",
+          "line": 67,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/hermit.rs",
+          "line": 5,
+          "detail": "extern \"C\" { 3 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/hermit.rs",
+          "line": 18,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/hermit.rs",
+          "line": 20,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/hermit.rs",
+          "line": 29,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/hermit.rs",
+          "line": 31,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/hermit.rs",
+          "line": 40,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/efi_rng.rs",
+          "line": 32,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/efi_rng.rs",
+          "line": 54,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/efi_rng.rs",
+          "line": 68,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/efi_rng.rs",
+          "line": 75,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/efi_rng.rs",
+          "line": 103,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/vxworks.rs",
+          "line": 15,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/vxworks.rs",
+          "line": 18,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/vxworks.rs",
+          "line": 40,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/vxworks.rs",
+          "line": 44,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/solid.rs",
+          "line": 7,
+          "detail": "extern \"C\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/solid.rs",
+          "line": 13,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/getrandom.rs",
+          "line": 28,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/wasm_js.rs",
+          "line": 58,
+          "detail": "extern \"C\" { 2 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/custom.rs",
+          "line": 9,
+          "detail": "extern \"Rust\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/custom.rs",
+          "line": 12,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/backends/rndr.rs",
+          "line": 17,
+          "detail": "rndr",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rndr.rs",
+          "line": 30,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/backends/rndr.rs",
+          "line": 48,
+          "detail": "rndr_fill",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rndr.rs",
+          "line": 52,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rndr.rs",
+          "line": 59,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rndr.rs",
+          "line": 120,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rndr.rs",
+          "line": 130,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/rndr.rs",
+          "line": 140,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/windows_legacy.rs",
+          "line": 22,
+          "detail": "extern \"system\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/windows_legacy.rs",
+          "line": 37,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/getentropy.rs",
+          "line": 28,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/windows.rs",
+          "line": 30,
+          "detail": "extern \"system\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/windows.rs",
+          "line": 51,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/solaris.rs",
+          "line": 27,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/solaris.rs",
+          "line": 35,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Ffi",
+          "file": "src/backends/fuchsia.rs",
+          "line": 7,
+          "detail": "extern \"C\" { 1 item(s) }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/backends/fuchsia.rs",
+          "line": 14,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
@@ -7709,633 +8339,10 @@
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeBlock",
-          "file": "src/error.rs",
-          "line": 156,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/error.rs",
-          "line": 163,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/wasi_p1.rs",
-          "line": 9,
-          "detail": "extern \"C\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/wasi_p1.rs",
-          "line": 25,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/backends/netbsd.rs",
-          "line": 19,
-          "detail": "polyfill_using_kern_arand",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/netbsd.rs",
-          "line": 32,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/netbsd.rs",
-          "line": 47,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/netbsd.rs",
-          "line": 55,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/netbsd.rs",
-          "line": 66,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/backends/netbsd.rs",
-          "line": 66,
-          "detail": "mem::transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/netbsd.rs",
-          "line": 67,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/fuchsia.rs",
+          "kind": "EnvRead",
+          "file": "build.rs",
           "line": 7,
-          "detail": "extern \"C\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/fuchsia.rs",
-          "line": 14,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/hermit.rs",
-          "line": 5,
-          "detail": "extern \"C\" { 3 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/hermit.rs",
-          "line": 18,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/hermit.rs",
-          "line": 20,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/hermit.rs",
-          "line": 29,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/hermit.rs",
-          "line": 31,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/hermit.rs",
-          "line": 40,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/vxworks.rs",
-          "line": 15,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/vxworks.rs",
-          "line": 18,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/vxworks.rs",
-          "line": 40,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/vxworks.rs",
-          "line": 44,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/backends/linux_raw.rs",
-          "line": 11,
-          "detail": "getrandom_syscall",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_raw.rs",
-          "line": 151,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_raw.rs",
-          "line": 156,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 17,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 24,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 28,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 28,
-          "detail": "transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 33,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 33,
-          "detail": "transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 35,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 81,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 81,
-          "detail": "transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/linux_android_with_fallback.rs",
-          "line": 82,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/use_file.rs",
-          "line": 49,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/use_file.rs",
-          "line": 57,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/use_file.rs",
-          "line": 131,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/use_file.rs",
-          "line": 150,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/use_file.rs",
-          "line": 164,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/use_file.rs",
-          "line": 206,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/use_file.rs",
-          "line": 220,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/solid.rs",
-          "line": 7,
-          "detail": "extern \"C\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/solid.rs",
-          "line": 13,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/wasi_p2_3.rs",
-          "line": 17,
-          "detail": "extern \"C\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/wasi_p2_3.rs",
-          "line": 44,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/wasi_p2_3.rs",
-          "line": 54,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/wasi_p2_3.rs",
-          "line": 66,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/getrandom.rs",
-          "line": 28,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/custom.rs",
-          "line": 9,
-          "detail": "extern \"Rust\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/custom.rs",
-          "line": 12,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/efi_rng.rs",
-          "line": 32,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/efi_rng.rs",
-          "line": 54,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/efi_rng.rs",
-          "line": 68,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/efi_rng.rs",
-          "line": 75,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/efi_rng.rs",
-          "line": 103,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/wasm_js.rs",
-          "line": 58,
-          "detail": "extern \"C\" { 2 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/backends/rndr.rs",
-          "line": 17,
-          "detail": "rndr",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rndr.rs",
-          "line": 30,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/backends/rndr.rs",
-          "line": 48,
-          "detail": "rndr_fill",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rndr.rs",
-          "line": 52,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rndr.rs",
-          "line": 59,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rndr.rs",
-          "line": 120,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rndr.rs",
-          "line": 130,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rndr.rs",
-          "line": 140,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/getentropy.rs",
-          "line": 29,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rdrand.rs",
-          "line": 39,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rdrand.rs",
-          "line": 80,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rdrand.rs",
-          "line": 85,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rdrand.rs",
-          "line": 112,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rdrand.rs",
-          "line": 175,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rdrand.rs",
-          "line": 184,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/rdrand.rs",
-          "line": 193,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/windows.rs",
-          "line": 30,
-          "detail": "extern \"system\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/windows.rs",
-          "line": 51,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/apple_other.rs",
-          "line": 10,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/esp_idf.rs",
-          "line": 7,
-          "detail": "extern \"C\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/esp_idf.rs",
-          "line": 18,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/solaris.rs",
-          "line": 27,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/solaris.rs",
-          "line": 35,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/backends/windows_legacy.rs",
-          "line": 22,
-          "detail": "extern \"system\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/backends/windows_legacy.rs",
-          "line": 37,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/lib.rs",
-          "line": 10,
-          "detail": "include_str",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/lib.rs",
-          "line": 91,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Ffi",
-          "file": "src/lib.rs",
-          "line": 123,
-          "detail": "extern \"C\" { 1 item(s) }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/lib.rs",
-          "line": 130,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/utils/get_errno.rs",
-          "line": 28,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/utils/sanitizer.rs",
-          "line": 3,
-          "detail": "unpoison",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/utils/sys_fill_exact.rs",
-          "line": 24,
-          "detail": "unsafe { .. }",
+          "detail": "std::env::var",
           "scope": "shipped"
         },
         {
@@ -8347,7 +8354,7 @@
         }
       ]
     },
-    "last_checked": "2026-07-31T15:02:35.382389+00:00"
+    "last_checked": "2026-12-07T18:45:11.769137380+00:00"
   },
   "h2": {
     "version": "0.4.21",
@@ -11261,12 +11268,12 @@
     "last_checked": "2026-07-31T15:03:35.770900+00:00"
   },
   "hyper": {
-    "version": "1.13.0",
+    "version": "1.13.1",
     "report": {
       "name": "hyper",
-      "version": "1.13.0",
+      "version": "1.13.1",
       "files_scanned": 64,
-      "lines_scanned": 23257,
+      "lines_scanned": 23324,
       "dependencies": [
         "atomic-waker",
         "bytes",
@@ -11296,55 +11303,6 @@
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/common/io/compat.rs",
-          "line": 18,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/common/io/compat.rs",
-          "line": 41,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/common/io/compat.rs",
-          "line": 58,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/common/io/compat.rs",
-          "line": 113,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/common/io/compat.rs",
-          "line": 121,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/common/task.rs",
-          "line": 28,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/proto/h1/conn.rs",
-          "line": 1221,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
           "file": "src/proto/h1/io.rs",
           "line": 247,
           "detail": "unsafe { .. }",
@@ -11359,6 +11317,13 @@
         },
         {
           "kind": "UnsafeBlock",
+          "file": "src/proto/h1/conn.rs",
+          "line": 1230,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
           "file": "src/proto/h1/role.rs",
           "line": 270,
           "detail": "unsafe { .. }",
@@ -11367,36 +11332,162 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/proto/h1/role.rs",
-          "line": 1111,
+          "line": 1119,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/proto/h1/role.rs",
-          "line": 1139,
+          "line": 1147,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/proto/h1/role.rs",
-          "line": 3529,
+          "line": 3537,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/proto/h1/role.rs",
-          "line": 3571,
+          "line": 3579,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/mod.rs",
+          "line": 84,
+          "detail": "UserDataPointer",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/mod.rs",
+          "line": 85,
+          "detail": "UserDataPointer",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/ffi/io.rs",
+          "line": 150,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/rt/timer.rs",
-          "line": 128,
+          "file": "src/ffi/io.rs",
+          "line": 162,
           "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/io.rs",
+          "line": 197,
+          "detail": "hyper_io",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/io.rs",
+          "line": 198,
+          "detail": "hyper_io",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/task.rs",
+          "line": 466,
+          "detail": "()",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/task.rs",
+          "line": 472,
+          "detail": "crate :: Error",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/ffi/task.rs",
+          "line": 518,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/ffi/task.rs",
+          "line": 518,
+          "detail": "std::mem::transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/ffi/body.rs",
+          "line": 221,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/body.rs",
+          "line": 246,
+          "detail": "UserBody",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/body.rs",
+          "line": 247,
+          "detail": "UserBody",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/body.rs",
+          "line": 298,
+          "detail": "hyper_buf",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/http_types.rs",
+          "line": 423,
+          "detail": "hyper_response",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/ffi/http_types.rs",
+          "line": 559,
+          "detail": "raw_name_value",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/ffi/http_types.rs",
+          "line": 631,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/ffi/http_types.rs",
+          "line": 695,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeImpl",
+          "file": "src/ffi/client.rs",
+          "line": 172,
+          "detail": "hyper_clientconn",
           "scope": "shipped"
         },
         {
@@ -11457,140 +11548,56 @@
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/ffi/io.rs",
-          "line": 150,
+          "file": "src/rt/timer.rs",
+          "line": 128,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/ffi/io.rs",
-          "line": 162,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/io.rs",
-          "line": 197,
-          "detail": "hyper_io",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/io.rs",
-          "line": 198,
-          "detail": "hyper_io",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/ffi/body.rs",
-          "line": 221,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/body.rs",
-          "line": 246,
-          "detail": "UserBody",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/body.rs",
-          "line": 247,
-          "detail": "UserBody",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/body.rs",
-          "line": 298,
-          "detail": "hyper_buf",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/mod.rs",
-          "line": 84,
-          "detail": "UserDataPointer",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/mod.rs",
-          "line": 85,
-          "detail": "UserDataPointer",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/task.rs",
-          "line": 466,
-          "detail": "()",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/task.rs",
-          "line": 472,
-          "detail": "crate :: Error",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/ffi/task.rs",
-          "line": 518,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/ffi/task.rs",
-          "line": 518,
-          "detail": "std::mem::transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/http_types.rs",
-          "line": 423,
-          "detail": "hyper_response",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/ffi/http_types.rs",
-          "line": 559,
-          "detail": "raw_name_value",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/ffi/http_types.rs",
-          "line": 631,
+          "file": "src/common/io/compat.rs",
+          "line": 18,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/ffi/http_types.rs",
-          "line": 695,
+          "file": "src/common/io/compat.rs",
+          "line": 41,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeImpl",
-          "file": "src/ffi/client.rs",
-          "line": 172,
-          "detail": "hyper_clientconn",
+          "kind": "UnsafeBlock",
+          "file": "src/common/io/compat.rs",
+          "line": 58,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/common/io/compat.rs",
+          "line": 113,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/common/io/compat.rs",
+          "line": 121,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/common/task.rs",
+          "line": 28,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-11-24T17:09:19.826210742+00:00"
+    "last_checked": "2026-12-07T18:45:20.733522922+00:00"
   },
   "idna": {
     "version": "1.1.0",
@@ -97727,12 +97734,12 @@
     "last_checked": "2026-07-31T15:02:54.942948+00:00"
   },
   "serde_json": {
-    "version": "1.0.154",
+    "version": "1.0.157",
     "report": {
       "name": "serde_json",
-      "version": "1.0.154",
+      "version": "1.0.157",
       "files_scanned": 38,
-      "lines_scanned": 18417,
+      "lines_scanned": 18662,
       "dependencies": [
         "foldhash",
         "indexmap",
@@ -97743,17 +97750,10 @@
       ],
       "signals": [
         {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 10,
-          "detail": "env::var_os",
-          "scope": "shipped"
-        },
-        {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 11,
-          "detail": "env::var_os",
+          "kind": "BuildTimeMacro",
+          "file": "src/lib.rs",
+          "line": 396,
+          "detail": "include",
           "scope": "shipped"
         },
         {
@@ -97766,56 +97766,56 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/read.rs",
-          "line": 749,
+          "line": 779,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/read.rs",
-          "line": 1042,
+          "line": 1072,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/raw.rs",
-          "line": 123,
+          "line": 134,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "Transmute",
           "file": "src/raw.rs",
-          "line": 123,
+          "line": 134,
           "detail": "mem::transmute",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/raw.rs",
-          "line": 127,
+          "line": 143,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "Transmute",
           "file": "src/raw.rs",
-          "line": 127,
+          "line": 143,
           "detail": "mem::transmute",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/raw.rs",
-          "line": 131,
+          "line": 147,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "Transmute",
           "file": "src/raw.rs",
-          "line": 131,
+          "line": 147,
           "detail": "mem::transmute",
           "scope": "shipped"
         },
@@ -97857,8 +97857,50 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/value/mod.rs",
-          "line": 231,
+          "line": 259,
           "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 24,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 25,
+          "detail": "env::var",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "build.rs",
+          "line": 27,
+          "detail": "fs::write",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "build.rs",
+          "line": 29,
+          "detail": "fs::write",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 33,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 34,
+          "detail": "env::var_os",
           "scope": "shipped"
         },
         {
@@ -97870,7 +97912,7 @@
         }
       ]
     },
-    "last_checked": "2026-10-12T14:45:12.192350221+00:00"
+    "last_checked": "2026-12-07T18:45:15.054463440+00:00"
   },
   "sha2": {
     "version": "0.11.3",
