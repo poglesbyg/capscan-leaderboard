@@ -84847,12 +84847,12 @@
     "last_checked": "2026-07-31T15:02:46.781061+00:00"
   },
   "rand": {
-    "version": "0.10.4",
+    "version": "0.10.5",
     "report": {
       "name": "rand",
-      "version": "0.10.4",
+      "version": "0.10.5",
       "files_scanned": 29,
-      "lines_scanned": 10502,
+      "lines_scanned": 10546,
       "dependencies": [
         "chacha20",
         "getrandom",
@@ -84860,27 +84860,6 @@
         "serde"
       ],
       "signals": [
-        {
-          "kind": "UnsafeFn",
-          "file": "src/rng.rs",
-          "line": 344,
-          "detail": "__unsafe",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/rng.rs",
-          "line": 403,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/rng.rs",
-          "line": 405,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
         {
           "kind": "UnsafeBlock",
           "file": "src/distr/integer.rs",
@@ -84945,6 +84924,27 @@
           "scope": "shipped"
         },
         {
+          "kind": "UnsafeFn",
+          "file": "src/rng.rs",
+          "line": 344,
+          "detail": "__unsafe",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/rng.rs",
+          "line": 403,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/rng.rs",
+          "line": 405,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
           "kind": "UnsafeBlock",
           "file": "src/rngs/thread.rs",
           "line": 166,
@@ -84974,7 +84974,7 @@
         }
       ]
     },
-    "last_checked": "2026-11-16T15:09:10.399968885+00:00"
+    "last_checked": "2026-12-09T20:11:11.176791709+00:00"
   },
   "rand_chacha": {
     "version": "0.10.0",
@@ -97638,17 +97638,31 @@
     "last_checked": "2026-07-31T15:03:20.120621+00:00"
   },
   "serde": {
-    "version": "1.0.229",
+    "version": "1.0.230",
     "report": {
       "name": "serde",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "files_scanned": 25,
-      "lines_scanned": 17306,
+      "lines_scanned": 17258,
       "dependencies": [
         "serde_core",
         "serde_derive"
       ],
       "signals": [
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/core/ser/impls.rs",
+          "line": 820,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/core/format.rs",
+          "line": 16,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
         {
           "kind": "EnvRead",
           "file": "build.rs",
@@ -97673,29 +97687,15 @@
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 61,
+          "line": 50,
           "detail": "env::var_os",
           "scope": "shipped"
         },
         {
           "kind": "ProcessSpawn",
           "file": "build.rs",
-          "line": 62,
+          "line": 51,
           "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/core/format.rs",
-          "line": 16,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/core/ser/impls.rs",
-          "line": 821,
-          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
@@ -97707,15 +97707,15 @@
         }
       ]
     },
-    "last_checked": "2026-07-31T15:02:52.307706+00:00"
+    "last_checked": "2026-12-09T20:11:13.056298754+00:00"
   },
   "serde_derive": {
-    "version": "1.0.229",
+    "version": "1.0.230",
     "report": {
       "name": "serde_derive",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "files_scanned": 28,
-      "lines_scanned": 8975,
+      "lines_scanned": 8973,
       "dependencies": [
         "proc-macro2",
         "quote",
@@ -97731,7 +97731,7 @@
         }
       ]
     },
-    "last_checked": "2026-07-31T15:02:54.942948+00:00"
+    "last_checked": "2026-12-09T20:11:13.768005901+00:00"
   },
   "serde_json": {
     "version": "1.0.157",

@@ -152,3 +152,6 @@
 {"name":"serde_json","old_version":"1.0.154","new_version":"1.0.157","checked_at":"2026-12-07T18:45:15.054457855+00:00","worst_severity":"medium","added_signals":3,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"block-buffer","old_version":"0.12.1","new_version":"0.12.2","checked_at":"2026-12-07T18:45:19.022241224+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"hyper","old_version":"1.13.0","new_version":"1.13.1","checked_at":"2026-12-07T18:45:20.733516965+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"rand","old_version":"0.10.4","new_version":"0.10.5","checked_at":"2026-12-09T20:11:11.176786469+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"serde","old_version":"1.0.229","new_version":"1.0.230","checked_at":"2026-12-09T20:11:13.056295488+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"serde_derive","old_version":"1.0.229","new_version":"1.0.230","checked_at":"2026-12-09T20:11:13.768003217+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
