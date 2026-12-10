@@ -3339,12 +3339,12 @@
     "last_checked": "2026-09-17T11:13:05.318667810+00:00"
   },
   "chrono": {
-    "version": "0.4.45",
+    "version": "0.4.46",
     "report": {
       "name": "chrono",
-      "version": "0.4.45",
+      "version": "0.4.46",
       "files_scanned": 41,
-      "lines_scanned": 33951,
+      "lines_scanned": 34156,
       "dependencies": [
         "arbitrary",
         "defmt",
@@ -3357,22 +3357,22 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/naive/date/mod.rs",
-          "line": 1496,
+          "line": 1520,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/offset/local/tz_info/timezone.rs",
+          "line": 551,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
-          "file": "src/offset/local/unix.rs",
-          "line": 92,
-          "detail": "env::var",
-          "scope": "shipped"
-        },
-        {
-          "kind": "EnvRead",
-          "file": "src/offset/local/unix.rs",
-          "line": 118,
-          "detail": "env::var",
+          "file": "src/offset/local/tz_info/timezone.rs",
+          "line": 864,
+          "detail": "std::env::var",
           "scope": "shipped"
         },
         {
@@ -3412,6 +3412,20 @@
         },
         {
           "kind": "EnvRead",
+          "file": "src/offset/local/unix.rs",
+          "line": 92,
+          "detail": "env::var",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "src/offset/local/unix.rs",
+          "line": 118,
+          "detail": "env::var",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
           "file": "src/offset/local/tz_data.rs",
           "line": 36,
           "detail": "std::env::var",
@@ -3420,7 +3434,7 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/offset/local/tz_data.rs",
-          "line": 158,
+          "line": 160,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -3439,20 +3453,6 @@
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeBlock",
-          "file": "src/offset/local/tz_info/timezone.rs",
-          "line": 550,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "EnvRead",
-          "file": "src/offset/local/tz_info/timezone.rs",
-          "line": 854,
-          "detail": "std::env::var",
-          "scope": "shipped"
-        },
-        {
           "kind": "UnsafeImpl",
           "file": "src/date.rs",
           "line": 468,
@@ -3461,7 +3461,7 @@
         }
       ]
     },
-    "last_checked": "2026-07-31T15:03:41.774970+00:00"
+    "last_checked": "2026-12-10T22:08:53.898472489+00:00"
   },
   "clap": {
     "version": "4.6.10",
@@ -4347,19 +4347,47 @@
     "last_checked": "2026-11-17T15:40:03.292371126+00:00"
   },
   "cpufeatures": {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "report": {
       "name": "cpufeatures",
-      "version": "0.3.1",
-      "files_scanned": 5,
-      "lines_scanned": 589,
+      "version": "0.3.2",
+      "files_scanned": 6,
+      "lines_scanned": 1246,
       "dependencies": [],
       "signals": [
         {
+          "kind": "BuildTimeMacro",
+          "file": "src/aarch64.rs",
+          "line": 7,
+          "detail": "include",
+          "scope": "shipped"
+        },
+        {
           "kind": "UnsafeBlock",
-          "file": "src/loongarch64.rs",
-          "line": 49,
+          "file": "src/aarch64.rs",
+          "line": 71,
           "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/aarch64.rs",
+          "line": 79,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/aarch64.rs",
+          "line": 517,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/x86.rs",
+          "line": 6,
+          "detail": "include",
           "scope": "shipped"
         },
         {
@@ -4371,28 +4399,56 @@
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/aarch64.rs",
-          "line": 37,
+          "file": "src/loongarch64.rs",
+          "line": 49,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeFn",
-          "file": "src/aarch64.rs",
-          "line": 133,
-          "detail": "sysctlbyname",
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 26,
+          "detail": "env::var",
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeBlock",
-          "file": "src/aarch64.rs",
-          "line": 160,
-          "detail": "unsafe { .. }",
+          "kind": "ProcessSpawn",
+          "file": "build.rs",
+          "line": 35,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 35,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 77,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "build.rs",
+          "line": 78,
+          "detail": "fs::write",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildScript",
+          "file": "build.rs",
+          "line": 0,
+          "detail": "build script present",
           "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-08-28T18:20:03.335348983+00:00"
+    "last_checked": "2026-12-10T22:08:50.500012539+00:00"
   },
   "crossbeam-utils": {
     "version": "0.8.23",
