@@ -4,7 +4,14 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-11T23:00:14.903742258+00:00</updated>
+  <updated>2026-12-12T21:45:28.745194715+00:00</updated>
+  <entry>
+    <title>indexmap: 2.14.2 -&gt; 2.15.0 (low severity)</title>
+    <link href="https://crates.io/crates/indexmap"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#indexmap-2.15.0-2026-12-12T21:45:12.751550767+00:00</id>
+    <updated>2026-12-12T21:45:12.751550767+00:00</updated>
+    <summary>+1 / -0 signal(s). Worst new severity: low.</summary>
+  </entry>
   <entry>
     <title>tracing-core: 0.1.36 -&gt; 0.1.37 (high severity)</title>
     <link href="https://crates.io/crates/tracing-core"/>
@@ -347,12 +354,5 @@
     <id>https://poglesbyg.github.io/capscan-leaderboard/#mio-1.2.5-2026-11-14T13:09:36.208854700+00:00</id>
     <updated>2026-11-14T13:09:36.208854700+00:00</updated>
     <summary>+1 / -1 signal(s). Worst new severity: high.</summary>
-  </entry>
-  <entry>
-    <title>cc: 1.11.1 -&gt; 1.11.2 (none severity)</title>
-    <link href="https://crates.io/crates/cc"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#cc-1.11.2-2026-11-13T14:08:58.084115815+00:00</id>
-    <updated>2026-11-13T14:08:58.084115815+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>

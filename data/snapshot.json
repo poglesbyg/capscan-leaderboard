@@ -11792,12 +11792,12 @@
     "last_checked": "2026-07-31T15:03:23.072288+00:00"
   },
   "indexmap": {
-    "version": "2.14.2",
+    "version": "2.15.0",
     "report": {
       "name": "indexmap",
-      "version": "2.14.2",
+      "version": "2.15.0",
       "files_scanned": 27,
-      "lines_scanned": 13676,
+      "lines_scanned": 14015,
       "dependencies": [
         "arbitrary",
         "borsh",
@@ -11809,20 +11809,6 @@
         "sval"
       ],
       "signals": [
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/map/disjoint.rs",
-          "line": 26,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/map/disjoint.rs",
-          "line": 55,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
         {
           "kind": "UnsafeBlock",
           "file": "src/map/slice.rs",
@@ -11848,6 +11834,20 @@
           "kind": "UnsafeBlock",
           "file": "src/map/slice.rs",
           "line": 43,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/map/disjoint.rs",
+          "line": 26,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/map/disjoint.rs",
+          "line": 55,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -11892,10 +11892,17 @@
           "line": 36,
           "detail": "unsafe { .. }",
           "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/lib.rs",
+          "line": 286,
+          "detail": "include_str",
+          "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-09-05T10:09:49.167300321+00:00"
+    "last_checked": "2026-12-12T21:45:12.751555683+00:00"
   },
   "itertools": {
     "version": "0.15.0",
