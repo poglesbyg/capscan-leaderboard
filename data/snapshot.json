@@ -11905,12 +11905,12 @@
     "last_checked": "2026-12-12T21:45:12.751555683+00:00"
   },
   "itertools": {
-    "version": "0.15.0",
+    "version": "0.16.0",
     "report": {
       "name": "itertools",
-      "version": "0.15.0",
-      "files_scanned": 52,
-      "lines_scanned": 15639,
+      "version": "0.16.0",
+      "files_scanned": 53,
+      "lines_scanned": 15633,
       "dependencies": [
         "either"
       ],
@@ -11987,7 +11987,7 @@
         }
       ]
     },
-    "last_checked": "2026-07-31T15:02:49.871411+00:00"
+    "last_checked": "2026-12-13T21:01:52.634458008+00:00"
   },
   "itoa": {
     "version": "1.0.19",

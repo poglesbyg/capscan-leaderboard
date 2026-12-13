@@ -164,3 +164,4 @@
 {"name":"rustls","old_version":"0.23.48","new_version":"0.23.49","checked_at":"2026-12-11T23:00:10.671691975+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"tracing-core","old_version":"0.1.36","new_version":"0.1.37","checked_at":"2026-12-11T23:00:13.384943252+00:00","worst_severity":"high","added_signals":1,"removed_signals":1,"added_dependencies":[],"removed_dependencies":["once_cell"]}
 {"name":"indexmap","old_version":"2.14.2","new_version":"2.15.0","checked_at":"2026-12-12T21:45:12.751550767+00:00","worst_severity":"low","added_signals":1,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"itertools","old_version":"0.15.0","new_version":"0.16.0","checked_at":"2026-12-13T21:01:52.634452168+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
