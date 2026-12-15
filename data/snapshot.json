@@ -1422,14 +1422,49 @@
     "last_checked": "2026-11-23T17:38:14.464173887+00:00"
   },
   "autocfg": {
-    "version": "1.5.1",
+    "version": "1.5.2",
     "report": {
       "name": "autocfg",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "files_scanned": 5,
       "lines_scanned": 925,
       "dependencies": [],
       "signals": [
+        {
+          "kind": "EnvRead",
+          "file": "src/rustc.rs",
+          "line": 19,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/rustc.rs",
+          "line": 34,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/rustc.rs",
+          "line": 63,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "src/rustc.rs",
+          "line": 71,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "src/rustc.rs",
+          "line": 81,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
         {
           "kind": "EnvRead",
           "file": "src/lib.rs",
@@ -1478,45 +1513,10 @@
           "line": 605,
           "detail": "env::var",
           "scope": "shipped"
-        },
-        {
-          "kind": "EnvRead",
-          "file": "src/rustc.rs",
-          "line": 19,
-          "detail": "env::var_os",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/rustc.rs",
-          "line": 34,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/rustc.rs",
-          "line": 63,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "EnvRead",
-          "file": "src/rustc.rs",
-          "line": 71,
-          "detail": "env::var_os",
-          "scope": "shipped"
-        },
-        {
-          "kind": "EnvRead",
-          "file": "src/rustc.rs",
-          "line": 81,
-          "detail": "env::var_os",
-          "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-07-31T15:02:55.855488+00:00"
+    "last_checked": "2026-12-15T00:54:31.553844053+00:00"
   },
   "base64": {
     "version": "0.23.1",
@@ -108853,12 +108853,12 @@
     "last_checked": "2026-11-25T16:55:53.304667730+00:00"
   },
   "tracing": {
-    "version": "0.1.44",
+    "version": "0.1.45",
     "report": {
       "name": "tracing",
-      "version": "0.1.44",
-      "files_scanned": 56,
-      "lines_scanned": 67851,
+      "version": "0.1.45",
+      "files_scanned": 8,
+      "lines_scanned": 7097,
       "dependencies": [
         "log",
         "pin-project-lite",
@@ -108867,16 +108867,9 @@
       ],
       "signals": [
         {
-          "kind": "UnsafeBlock",
-          "file": "src/lib.rs",
-          "line": 1100,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
           "kind": "UnsafeImpl",
           "file": "src/span.rs",
-          "line": 1601,
+          "line": 1615,
           "detail": "PhantomNotSend",
           "scope": "shipped"
         },
@@ -108897,20 +108890,27 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/instrument.rs",
-          "line": 370,
+          "line": 378,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/instrument.rs",
-          "line": 371,
+          "line": 379,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/lib.rs",
+          "line": 1115,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-07-31T15:03:38.263565+00:00"
+    "last_checked": "2026-12-15T00:54:41.617046251+00:00"
   },
   "tracing-core": {
     "version": "0.1.37",
