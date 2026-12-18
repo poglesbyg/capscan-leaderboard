@@ -4,7 +4,14 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-15T00:54:43.089647571+00:00</updated>
+  <updated>2026-12-18T12:11:28.989153331+00:00</updated>
+  <entry>
+    <title>cc: 1.14.0 -&gt; 1.15.0 (none severity)</title>
+    <link href="https://crates.io/crates/cc"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#cc-1.15.0-2026-12-18T12:11:12.381907522+00:00</id>
+    <updated>2026-12-18T12:11:12.381907522+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>tracing: 0.1.44 -&gt; 0.1.45 (none severity)</title>
     <link href="https://crates.io/crates/tracing"/>
@@ -346,13 +353,6 @@
     <link href="https://crates.io/crates/regex-syntax"/>
     <id>https://poglesbyg.github.io/capscan-leaderboard/#regex-syntax-0.8.12-2026-11-18T15:18:07.013187002+00:00</id>
     <updated>2026-11-18T15:18:07.013187002+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>clap_lex: 1.1.1 -&gt; 1.1.2 (none severity)</title>
-    <link href="https://crates.io/crates/clap_lex"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#clap_lex-1.1.2-2026-11-17T15:40:03.292366204+00:00</id>
-    <updated>2026-11-17T15:40:03.292366204+00:00</updated>
     <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>
