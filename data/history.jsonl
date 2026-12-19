@@ -168,3 +168,5 @@
 {"name":"autocfg","old_version":"1.5.1","new_version":"1.5.2","checked_at":"2026-12-15T00:54:31.553840147+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"tracing","old_version":"0.1.44","new_version":"0.1.45","checked_at":"2026-12-15T00:54:41.617042625+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"cc","old_version":"1.14.0","new_version":"1.15.0","checked_at":"2026-12-18T12:11:12.381907522+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"smallvec","old_version":"1.16.6","new_version":"1.16.7","checked_at":"2026-12-19T11:38:23.583014095+00:00","worst_severity":"high","added_signals":2,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"block-buffer","old_version":"0.12.2","new_version":"0.12.3","checked_at":"2026-12-19T11:38:27.769012500+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}

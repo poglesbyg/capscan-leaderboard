@@ -4,7 +4,21 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-18T12:11:28.989153331+00:00</updated>
+  <updated>2026-12-19T11:38:35.508582521+00:00</updated>
+  <entry>
+    <title>block-buffer: 0.12.2 -&gt; 0.12.3 (none severity)</title>
+    <link href="https://crates.io/crates/block-buffer"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#block-buffer-0.12.3-2026-12-19T11:38:27.769012500+00:00</id>
+    <updated>2026-12-19T11:38:27.769012500+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>smallvec: 1.16.6 -&gt; 1.16.7 (high severity)</title>
+    <link href="https://crates.io/crates/smallvec"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#smallvec-1.16.7-2026-12-19T11:38:23.583014095+00:00</id>
+    <updated>2026-12-19T11:38:23.583014095+00:00</updated>
+    <summary>+2 / -0 signal(s). Worst new severity: high.</summary>
+  </entry>
   <entry>
     <title>cc: 1.14.0 -&gt; 1.15.0 (none severity)</title>
     <link href="https://crates.io/crates/cc"/>
@@ -339,20 +353,6 @@
     <link href="https://crates.io/crates/smallvec"/>
     <id>https://poglesbyg.github.io/capscan-leaderboard/#smallvec-1.16.6-2026-11-18T15:18:11.476343386+00:00</id>
     <updated>2026-11-18T15:18:11.476343386+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>regex-automata: 0.4.18 -&gt; 0.4.19 (none severity)</title>
-    <link href="https://crates.io/crates/regex-automata"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#regex-automata-0.4.19-2026-11-18T15:18:10.515754557+00:00</id>
-    <updated>2026-11-18T15:18:10.515754557+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>regex-syntax: 0.8.11 -&gt; 0.8.12 (none severity)</title>
-    <link href="https://crates.io/crates/regex-syntax"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#regex-syntax-0.8.12-2026-11-18T15:18:07.013187002+00:00</id>
-    <updated>2026-11-18T15:18:07.013187002+00:00</updated>
     <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>
