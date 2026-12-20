@@ -4,7 +4,21 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-19T11:38:35.508582521+00:00</updated>
+  <updated>2026-12-20T11:47:07.786782957+00:00</updated>
+  <entry>
+    <title>rand_chacha: 0.10.0 -&gt; 0.10.1 (none severity)</title>
+    <link href="https://crates.io/crates/rand_chacha"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#rand_chacha-0.10.1-2026-12-20T11:47:01.921296679+00:00</id>
+    <updated>2026-12-20T11:47:01.921296679+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>libc: 0.2.191 -&gt; 0.2.192 (high severity)</title>
+    <link href="https://crates.io/crates/libc"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#libc-0.2.192-2026-12-20T11:47:00.853470738+00:00</id>
+    <updated>2026-12-20T11:47:00.853470738+00:00</updated>
+    <summary>+12 / -9 signal(s). Worst new severity: high.</summary>
+  </entry>
   <entry>
     <title>block-buffer: 0.12.2 -&gt; 0.12.3 (none severity)</title>
     <link href="https://crates.io/crates/block-buffer"/>
@@ -339,20 +353,6 @@
     <link href="https://crates.io/crates/bytes"/>
     <id>https://poglesbyg.github.io/capscan-leaderboard/#bytes-1.12.2-2026-11-18T15:18:14.806009242+00:00</id>
     <updated>2026-11-18T15:18:14.806009242+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>regex: 1.13.1 -&gt; 1.13.2 (high severity)</title>
-    <link href="https://crates.io/crates/regex"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#regex-1.13.2-2026-11-18T15:18:11.920739002+00:00</id>
-    <updated>2026-11-18T15:18:11.920739002+00:00</updated>
-    <summary>+1 / -0 signal(s). Worst new severity: high.</summary>
-  </entry>
-  <entry>
-    <title>smallvec: 1.16.5 -&gt; 1.16.6 (none severity)</title>
-    <link href="https://crates.io/crates/smallvec"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#smallvec-1.16.6-2026-11-18T15:18:11.476343386+00:00</id>
-    <updated>2026-11-18T15:18:11.476343386+00:00</updated>
     <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>
