@@ -173,3 +173,4 @@
 {"name":"libc","old_version":"0.2.191","new_version":"0.2.192","checked_at":"2026-12-20T11:47:00.853470738+00:00","worst_severity":"high","added_signals":12,"removed_signals":9,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"rand_chacha","old_version":"0.10.0","new_version":"0.10.1","checked_at":"2026-12-20T11:47:01.921296679+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"tokio","old_version":"1.54.2","new_version":"1.55.0","checked_at":"2026-12-21T14:32:41.700830931+00:00","worst_severity":"high","added_signals":4,"removed_signals":4,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"rustix","old_version":"1.1.6","new_version":"1.1.7","checked_at":"2026-12-22T13:42:48.526647127+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
