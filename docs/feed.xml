@@ -4,7 +4,21 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-22T13:43:01.822502268+00:00</updated>
+  <updated>2026-12-23T13:18:24.248856425+00:00</updated>
+  <entry>
+    <title>thiserror: 2.0.21 -&gt; 2.0.24 (none severity)</title>
+    <link href="https://crates.io/crates/thiserror"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#thiserror-2.0.24-2026-12-23T13:18:13.731643075+00:00</id>
+    <updated>2026-12-23T13:18:13.731643075+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>thiserror-impl: 2.0.21 -&gt; 2.0.24 (none severity)</title>
+    <link href="https://crates.io/crates/thiserror-impl"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#thiserror-impl-2.0.24-2026-12-23T13:18:13.331278189+00:00</id>
+    <updated>2026-12-23T13:18:13.331278189+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>rustix: 1.1.6 -&gt; 1.1.7 (none severity)</title>
     <link href="https://crates.io/crates/rustix"/>
@@ -339,20 +353,6 @@
     <link href="https://crates.io/crates/toml"/>
     <id>https://poglesbyg.github.io/capscan-leaderboard/#toml-1.2.2+spec-1.1.0-2026-11-21T14:23:27.817648658+00:00</id>
     <updated>2026-11-21T14:23:27.817648658+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>pin-project-lite: 0.2.17 -&gt; 0.2.18 (none severity)</title>
-    <link href="https://crates.io/crates/pin-project-lite"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#pin-project-lite-0.2.18-2026-11-20T15:02:37.152598903+00:00</id>
-    <updated>2026-11-20T15:02:37.152598903+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>clap: 4.6.8 -&gt; 4.6.9 (none severity)</title>
-    <link href="https://crates.io/crates/clap"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#clap-4.6.9-2026-11-20T15:02:34.852939433+00:00</id>
-    <updated>2026-11-20T15:02:34.852939433+00:00</updated>
     <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>

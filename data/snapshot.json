@@ -100760,10 +100760,10 @@
     "last_checked": "2026-07-31T15:03:41.218124+00:00"
   },
   "thiserror": {
-    "version": "2.0.21",
+    "version": "2.0.24",
     "report": {
       "name": "thiserror",
-      "version": "2.0.21",
+      "version": "2.0.24",
       "files_scanned": 8,
       "lines_scanned": 694,
       "dependencies": [
@@ -100884,15 +100884,15 @@
         }
       ]
     },
-    "last_checked": "2026-09-24T11:19:13.821003010+00:00"
+    "last_checked": "2026-12-23T13:18:13.731647201+00:00"
   },
   "thiserror-impl": {
-    "version": "2.0.21",
+    "version": "2.0.24",
     "report": {
       "name": "thiserror-impl",
-      "version": "2.0.21",
+      "version": "2.0.24",
       "files_scanned": 11,
-      "lines_scanned": 2468,
+      "lines_scanned": 2479,
       "dependencies": [
         "proc-macro2",
         "quote",
@@ -100908,7 +100908,7 @@
         }
       ]
     },
-    "last_checked": "2026-09-24T11:19:13.216027499+00:00"
+    "last_checked": "2026-12-23T13:18:13.331280873+00:00"
   },
   "time": {
     "version": "0.3.55",
