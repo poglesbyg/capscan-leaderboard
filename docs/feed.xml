@@ -4,7 +4,21 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-23T13:18:24.248856425+00:00</updated>
+  <updated>2026-12-25T13:16:59.768924137+00:00</updated>
+  <entry>
+    <title>smallvec: 1.16.7 -&gt; 2.0.0 (high severity)</title>
+    <link href="https://crates.io/crates/smallvec"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#smallvec-2.0.0-2026-12-25T13:16:54.549501383+00:00</id>
+    <updated>2026-12-25T13:16:54.549501383+00:00</updated>
+    <summary>+10 / -8 signal(s). Worst new severity: high. New dependencies: add-syntax, arrayvec, borsh, bytemuck, bytes, defmt, encase, equivalent, heapless, proptest, rayon, rkyv, schemars, serde_core, stable_deref_trait, tinyvec, zerocopy, zeroize.</summary>
+  </entry>
+  <entry>
+    <title>cc: 1.15.0 -&gt; 1.16.0 (none severity)</title>
+    <link href="https://crates.io/crates/cc"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#cc-1.16.0-2026-12-25T13:16:54.298057840+00:00</id>
+    <updated>2026-12-25T13:16:54.298057840+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>thiserror: 2.0.21 -&gt; 2.0.24 (none severity)</title>
     <link href="https://crates.io/crates/thiserror"/>
@@ -340,19 +354,5 @@
     <id>https://poglesbyg.github.io/capscan-leaderboard/#zerocopy-0.8.64-2026-11-21T14:23:29.392633813+00:00</id>
     <updated>2026-11-21T14:23:29.392633813+00:00</updated>
     <summary>+4 / -0 signal(s). Worst new severity: high.</summary>
-  </entry>
-  <entry>
-    <title>url: 2.5.8 -&gt; 2.5.9 (none severity)</title>
-    <link href="https://crates.io/crates/url"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#url-2.5.9-2026-11-21T14:23:28.630722503+00:00</id>
-    <updated>2026-11-21T14:23:28.630722503+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>toml: 1.2.1+spec-1.1.0 -&gt; 1.2.2+spec-1.1.0 (none severity)</title>
-    <link href="https://crates.io/crates/toml"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#toml-1.2.2+spec-1.1.0-2026-11-21T14:23:27.817648658+00:00</id>
-    <updated>2026-11-21T14:23:27.817648658+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>
