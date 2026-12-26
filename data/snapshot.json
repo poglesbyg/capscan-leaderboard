@@ -84817,12 +84817,12 @@
     "last_checked": "2026-07-31T15:03:28.829315+00:00"
   },
   "proc-macro2": {
-    "version": "1.0.107",
+    "version": "1.0.109",
     "report": {
       "name": "proc-macro2",
-      "version": "1.0.107",
+      "version": "1.0.109",
       "files_scanned": 16,
-      "lines_scanned": 6296,
+      "lines_scanned": 6326,
       "dependencies": [
         "unicode-ident"
       ],
@@ -84905,16 +84905,16 @@
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeBlock",
-          "file": "src/lib.rs",
-          "line": 1422,
-          "detail": "unsafe { .. }",
+          "kind": "BuildTimeMacro",
+          "file": "src/probe/proc_macro_span.rs",
+          "line": 55,
+          "detail": "option_env",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/wrapper.rs",
-          "line": 806,
+          "file": "src/lib.rs",
+          "line": 1423,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -84926,10 +84926,10 @@
           "scope": "shipped"
         },
         {
-          "kind": "BuildTimeMacro",
-          "file": "src/probe/proc_macro_span.rs",
-          "line": 55,
-          "detail": "option_env",
+          "kind": "UnsafeBlock",
+          "file": "src/wrapper.rs",
+          "line": 806,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
@@ -84941,7 +84941,7 @@
         }
       ]
     },
-    "last_checked": "2026-07-31T15:02:46.355539+00:00"
+    "last_checked": "2026-12-26T12:37:23.124096692+00:00"
   },
   "quote": {
     "version": "1.0.47",

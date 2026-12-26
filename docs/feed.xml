@@ -4,7 +4,14 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-25T13:16:59.768924137+00:00</updated>
+  <updated>2026-12-26T12:37:37.899739762+00:00</updated>
+  <entry>
+    <title>proc-macro2: 1.0.107 -&gt; 1.0.109 (none severity)</title>
+    <link href="https://crates.io/crates/proc-macro2"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#proc-macro2-1.0.109-2026-12-26T12:37:23.124093247+00:00</id>
+    <updated>2026-12-26T12:37:23.124093247+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>smallvec: 1.16.7 -&gt; 2.0.0 (high severity)</title>
     <link href="https://crates.io/crates/smallvec"/>
@@ -347,12 +354,5 @@
     <id>https://poglesbyg.github.io/capscan-leaderboard/#hashbrown-0.17.2-2026-11-22T14:16:02.997376419+00:00</id>
     <updated>2026-11-22T14:16:02.997376419+00:00</updated>
     <summary>+0 / -1 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>zerocopy: 0.8.63 -&gt; 0.8.64 (high severity)</title>
-    <link href="https://crates.io/crates/zerocopy"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#zerocopy-0.8.64-2026-11-21T14:23:29.392633813+00:00</id>
-    <updated>2026-11-21T14:23:29.392633813+00:00</updated>
-    <summary>+4 / -0 signal(s). Worst new severity: high.</summary>
   </entry>
 </feed>
