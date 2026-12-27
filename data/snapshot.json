@@ -84817,12 +84817,12 @@
     "last_checked": "2026-07-31T15:03:28.829315+00:00"
   },
   "proc-macro2": {
-    "version": "1.0.109",
+    "version": "1.0.112",
     "report": {
       "name": "proc-macro2",
-      "version": "1.0.109",
+      "version": "1.0.112",
       "files_scanned": 16,
-      "lines_scanned": 6326,
+      "lines_scanned": 6350,
       "dependencies": [
         "unicode-ident"
       ],
@@ -84941,7 +84941,7 @@
         }
       ]
     },
-    "last_checked": "2026-12-26T12:37:23.124096692+00:00"
+    "last_checked": "2026-12-27T12:49:22.419074801+00:00"
   },
   "quote": {
     "version": "1.0.47",
