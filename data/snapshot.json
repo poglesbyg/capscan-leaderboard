@@ -84817,12 +84817,12 @@
     "last_checked": "2026-07-31T15:03:28.829315+00:00"
   },
   "proc-macro2": {
-    "version": "1.0.112",
+    "version": "1.0.113",
     "report": {
       "name": "proc-macro2",
-      "version": "1.0.112",
+      "version": "1.0.113",
       "files_scanned": 16,
-      "lines_scanned": 6350,
+      "lines_scanned": 6358,
       "dependencies": [
         "unicode-ident"
       ],
@@ -84941,7 +84941,7 @@
         }
       ]
     },
-    "last_checked": "2026-12-27T12:49:22.419074801+00:00"
+    "last_checked": "2026-12-28T15:50:04.793389210+00:00"
   },
   "quote": {
     "version": "1.0.47",
@@ -100987,12 +100987,12 @@
     "last_checked": "2026-07-31T15:03:13.384272+00:00"
   },
   "syn": {
-    "version": "3.0.10",
+    "version": "3.0.12",
     "report": {
       "name": "syn",
-      "version": "3.0.10",
+      "version": "3.0.12",
       "files_scanned": 55,
-      "lines_scanned": 51803,
+      "lines_scanned": 51826,
       "dependencies": [
         "proc-macro2",
         "quote",
@@ -101011,20 +101011,6 @@
           "file": "src/thread.rs",
           "line": 18,
           "detail": "ThreadBound < T >",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/discouraged.rs",
-          "line": 199,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/discouraged.rs",
-          "line": 199,
-          "detail": "mem::transmute",
           "scope": "shipped"
         },
         {
@@ -101250,10 +101236,24 @@
           "line": 394,
           "detail": "mem::transmute",
           "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/discouraged.rs",
+          "line": 199,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/discouraged.rs",
+          "line": 199,
+          "detail": "mem::transmute",
+          "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-11-09T15:31:54.942683697+00:00"
+    "last_checked": "2026-12-28T15:50:04.110376363+00:00"
   },
   "tempfile": {
     "version": "3.27.0",
@@ -101370,10 +101370,10 @@
     "last_checked": "2026-07-31T15:03:41.218124+00:00"
   },
   "thiserror": {
-    "version": "2.0.24",
+    "version": "2.0.27",
     "report": {
       "name": "thiserror",
-      "version": "2.0.24",
+      "version": "2.0.27",
       "files_scanned": 8,
       "lines_scanned": 694,
       "dependencies": [
@@ -101494,19 +101494,20 @@
         }
       ]
     },
-    "last_checked": "2026-12-23T13:18:13.731647201+00:00"
+    "last_checked": "2026-12-28T15:50:06.235117833+00:00"
   },
   "thiserror-impl": {
-    "version": "2.0.24",
+    "version": "2.0.27",
     "report": {
       "name": "thiserror-impl",
-      "version": "2.0.24",
+      "version": "2.0.27",
       "files_scanned": 11,
-      "lines_scanned": 2479,
+      "lines_scanned": 2490,
       "dependencies": [
         "proc-macro2",
         "quote",
-        "syn"
+        "syn",
+        "unicode-ident"
       ],
       "signals": [
         {
@@ -101518,7 +101519,7 @@
         }
       ]
     },
-    "last_checked": "2026-12-23T13:18:13.331280873+00:00"
+    "last_checked": "2026-12-28T15:50:05.919104516+00:00"
   },
   "time": {
     "version": "0.3.55",
@@ -103309,12 +103310,12 @@
     "last_checked": "2026-08-01T08:24:22.290875548+00:00"
   },
   "tokio": {
-    "version": "1.55.0",
+    "version": "1.55.1",
     "report": {
       "name": "tokio",
-      "version": "1.55.0",
+      "version": "1.55.1",
       "files_scanned": 384,
-      "lines_scanned": 112371,
+      "lines_scanned": 112656,
       "dependencies": [
         "bytes",
         "mio",
@@ -105321,7 +105322,7 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/io/blocking.rs",
-          "line": 456,
+          "line": 455,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -105468,84 +105469,84 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/runtime/park.rs",
-          "line": 402,
+          "line": 423,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/runtime/park.rs",
-          "line": 419,
+          "line": 440,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeFn",
           "file": "src/runtime/park.rs",
-          "line": 424,
+          "line": 445,
           "detail": "unparker_to_raw_waker",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeFn",
           "file": "src/runtime/park.rs",
-          "line": 431,
+          "line": 452,
           "detail": "clone",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/runtime/park.rs",
-          "line": 435,
+          "line": 456,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/runtime/park.rs",
-          "line": 438,
+          "line": 459,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeFn",
           "file": "src/runtime/park.rs",
-          "line": 441,
+          "line": 462,
           "detail": "drop_waker",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/runtime/park.rs",
-          "line": 445,
+          "line": 466,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeFn",
           "file": "src/runtime/park.rs",
-          "line": 448,
+          "line": 469,
           "detail": "wake",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/runtime/park.rs",
-          "line": 452,
+          "line": 473,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeFn",
           "file": "src/runtime/park.rs",
-          "line": 456,
+          "line": 477,
           "detail": "wake_by_ref",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/runtime/park.rs",
-          "line": 461,
+          "line": 482,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -106846,6 +106847,13 @@
         },
         {
           "kind": "UnsafeBlock",
+          "file": "src/runtime/io/driver/uring/tests.rs",
+          "line": 181,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
           "file": "src/runtime/io/driver/uring.rs",
           "line": 89,
           "detail": "unsafe { .. }",
@@ -106854,7 +106862,7 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/runtime/io/driver/uring.rs",
-          "line": 183,
+          "line": 184,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -108562,56 +108570,56 @@
         {
           "kind": "UnsafeBlock",
           "file": "src/sync/broadcast.rs",
-          "line": 1043,
+          "line": 1047,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/sync/broadcast.rs",
-          "line": 1299,
+          "line": 1303,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/sync/broadcast.rs",
-          "line": 1647,
+          "line": 1651,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/sync/broadcast.rs",
-          "line": 1687,
+          "line": 1691,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/sync/broadcast.rs",
-          "line": 1702,
+          "line": 1706,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/sync/broadcast.rs",
-          "line": 1709,
+          "line": 1713,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeImpl",
           "file": "src/sync/broadcast.rs",
-          "line": 1719,
+          "line": 1723,
           "detail": "Waiter",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/sync/broadcast.rs",
-          "line": 1735,
+          "line": 1739,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -109688,7 +109696,7 @@
         }
       ]
     },
-    "last_checked": "2026-12-21T14:32:41.700862059+00:00"
+    "last_checked": "2026-12-28T15:50:13.040122920+00:00"
   },
   "toml": {
     "version": "1.2.3+spec-1.1.0",

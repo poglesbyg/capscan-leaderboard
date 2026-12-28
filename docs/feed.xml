@@ -4,7 +4,42 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2026-12-27T12:49:37.492844099+00:00</updated>
+  <updated>2026-12-28T15:50:17.465196914+00:00</updated>
+  <entry>
+    <title>tokio: 1.55.0 -&gt; 1.55.1 (none severity)</title>
+    <link href="https://crates.io/crates/tokio"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#tokio-1.55.1-2026-12-28T15:50:13.040084438+00:00</id>
+    <updated>2026-12-28T15:50:13.040084438+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>thiserror: 2.0.24 -&gt; 2.0.27 (none severity)</title>
+    <link href="https://crates.io/crates/thiserror"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#thiserror-2.0.27-2026-12-28T15:50:06.235114156+00:00</id>
+    <updated>2026-12-28T15:50:06.235114156+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>thiserror-impl: 2.0.24 -&gt; 2.0.27 (medium severity)</title>
+    <link href="https://crates.io/crates/thiserror-impl"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#thiserror-impl-2.0.27-2026-12-28T15:50:05.919101220+00:00</id>
+    <updated>2026-12-28T15:50:05.919101220+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: medium. New dependencies: unicode-ident.</summary>
+  </entry>
+  <entry>
+    <title>proc-macro2: 1.0.112 -&gt; 1.0.113 (none severity)</title>
+    <link href="https://crates.io/crates/proc-macro2"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#proc-macro2-1.0.113-2026-12-28T15:50:04.793385113+00:00</id>
+    <updated>2026-12-28T15:50:04.793385113+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>syn: 3.0.10 -&gt; 3.0.12 (none severity)</title>
+    <link href="https://crates.io/crates/syn"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#syn-3.0.12-2026-12-28T15:50:04.110371484+00:00</id>
+    <updated>2026-12-28T15:50:04.110371484+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>proc-macro2: 1.0.109 -&gt; 1.0.112 (none severity)</title>
     <link href="https://crates.io/crates/proc-macro2"/>
@@ -319,40 +354,5 @@
     <id>https://poglesbyg.github.io/capscan-leaderboard/#zerocopy-0.8.65-2026-11-25T16:55:55.232891574+00:00</id>
     <updated>2026-11-25T16:55:55.232891574+00:00</updated>
     <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>toml: 1.2.2+spec-1.1.0 -&gt; 1.2.3+spec-1.1.0 (none severity)</title>
-    <link href="https://crates.io/crates/toml"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#toml-1.2.3+spec-1.1.0-2026-11-25T16:55:53.304665005+00:00</id>
-    <updated>2026-11-25T16:55:53.304665005+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>sha2: 0.11.1 -&gt; 0.11.2 (none severity)</title>
-    <link href="https://crates.io/crates/sha2"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#sha2-0.11.2-2026-11-25T16:55:52.048529668+00:00</id>
-    <updated>2026-11-25T16:55:52.048529668+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>clap: 4.6.9 -&gt; 4.6.10 (none severity)</title>
-    <link href="https://crates.io/crates/clap"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#clap-4.6.10-2026-11-25T16:55:45.740575613+00:00</id>
-    <updated>2026-11-25T16:55:45.740575613+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>hyper: 1.12.0 -&gt; 1.13.0 (none severity)</title>
-    <link href="https://crates.io/crates/hyper"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#hyper-1.13.0-2026-11-24T17:09:19.826205494+00:00</id>
-    <updated>2026-11-24T17:09:19.826205494+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>anyhow: 1.0.104 -&gt; 1.0.105 (high severity)</title>
-    <link href="https://crates.io/crates/anyhow"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#anyhow-1.0.105-2026-11-23T17:38:14.464165863+00:00</id>
-    <updated>2026-11-23T17:38:14.464165863+00:00</updated>
-    <summary>+1 / -0 signal(s). Worst new severity: high.</summary>
   </entry>
 </feed>
