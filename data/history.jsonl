@@ -185,3 +185,4 @@
 {"name":"thiserror-impl","old_version":"2.0.24","new_version":"2.0.27","checked_at":"2026-12-28T15:50:05.919101220+00:00","worst_severity":"medium","added_signals":0,"removed_signals":0,"added_dependencies":["unicode-ident"],"removed_dependencies":[]}
 {"name":"thiserror","old_version":"2.0.24","new_version":"2.0.27","checked_at":"2026-12-28T15:50:06.235114156+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"tokio","old_version":"1.55.0","new_version":"1.55.1","checked_at":"2026-12-28T15:50:13.040084438+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"bitflags","old_version":"2.13.2","new_version":"2.13.3","checked_at":"2026-12-29T14:42:05.220896078+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}

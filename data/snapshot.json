@@ -1658,12 +1658,12 @@
     "last_checked": "2026-08-05T08:39:09.358871855+00:00"
   },
   "bitflags": {
-    "version": "2.13.2",
+    "version": "2.13.3",
     "report": {
       "name": "bitflags",
-      "version": "2.13.2",
+      "version": "2.13.3",
       "files_scanned": 45,
-      "lines_scanned": 6018,
+      "lines_scanned": 6145,
       "dependencies": [
         "arbitrary",
         "bytemuck",
@@ -1671,7 +1671,7 @@
       ],
       "signals": []
     },
-    "last_checked": "2026-09-10T10:52:38.273687133+00:00"
+    "last_checked": "2026-12-29T14:42:05.220900174+00:00"
   },
   "block-buffer": {
     "version": "0.12.3",
