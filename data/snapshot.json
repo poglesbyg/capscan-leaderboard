@@ -1658,12 +1658,12 @@
     "last_checked": "2026-08-05T08:39:09.358871855+00:00"
   },
   "bitflags": {
-    "version": "2.13.3",
+    "version": "2.13.4",
     "report": {
       "name": "bitflags",
-      "version": "2.13.3",
+      "version": "2.13.4",
       "files_scanned": 45,
-      "lines_scanned": 6145,
+      "lines_scanned": 6154,
       "dependencies": [
         "arbitrary",
         "bytemuck",
@@ -1671,7 +1671,7 @@
       ],
       "signals": []
     },
-    "last_checked": "2026-12-29T14:42:05.220900174+00:00"
+    "last_checked": "2026-12-31T14:01:19.054956252+00:00"
   },
   "block-buffer": {
     "version": "0.12.3",
@@ -97874,12 +97874,12 @@
     "last_checked": "2026-12-09T20:11:13.768005901+00:00"
   },
   "serde_json": {
-    "version": "1.0.157",
+    "version": "1.0.158",
     "report": {
       "name": "serde_json",
-      "version": "1.0.157",
+      "version": "1.0.158",
       "files_scanned": 38,
-      "lines_scanned": 18662,
+      "lines_scanned": 18663,
       "dependencies": [
         "foldhash",
         "indexmap",
@@ -97915,48 +97915,6 @@
           "file": "src/read.rs",
           "line": 1072,
           "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/raw.rs",
-          "line": 134,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/raw.rs",
-          "line": 134,
-          "detail": "mem::transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/raw.rs",
-          "line": 143,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/raw.rs",
-          "line": 143,
-          "detail": "mem::transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/raw.rs",
-          "line": 147,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/raw.rs",
-          "line": 147,
-          "detail": "mem::transmute",
           "scope": "shipped"
         },
         {
@@ -97999,6 +97957,48 @@
           "file": "src/value/mod.rs",
           "line": 259,
           "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/raw.rs",
+          "line": 134,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/raw.rs",
+          "line": 134,
+          "detail": "mem::transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/raw.rs",
+          "line": 143,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/raw.rs",
+          "line": 143,
+          "detail": "mem::transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/raw.rs",
+          "line": 147,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/raw.rs",
+          "line": 147,
+          "detail": "mem::transmute",
           "scope": "shipped"
         },
         {
@@ -98052,7 +98052,7 @@
         }
       ]
     },
-    "last_checked": "2026-12-07T18:45:15.054463440+00:00"
+    "last_checked": "2026-12-31T14:01:21.954616476+00:00"
   },
   "sha2": {
     "version": "0.11.3",
@@ -100987,12 +100987,12 @@
     "last_checked": "2026-07-31T15:03:13.384272+00:00"
   },
   "syn": {
-    "version": "3.0.12",
+    "version": "3.0.14",
     "report": {
       "name": "syn",
-      "version": "3.0.12",
+      "version": "3.0.14",
       "files_scanned": 55,
-      "lines_scanned": 51826,
+      "lines_scanned": 51907,
       "dependencies": [
         "proc-macro2",
         "quote",
@@ -101000,17 +101000,45 @@
       ],
       "signals": [
         {
-          "kind": "UnsafeImpl",
-          "file": "src/thread.rs",
-          "line": 12,
-          "detail": "ThreadBound < T >",
+          "kind": "UnsafeBlock",
+          "file": "src/parse.rs",
+          "line": 383,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeImpl",
-          "file": "src/thread.rs",
-          "line": 18,
-          "detail": "ThreadBound < T >",
+          "kind": "Transmute",
+          "file": "src/parse.rs",
+          "line": 383,
+          "detail": "mem::transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/parse.rs",
+          "line": 394,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/parse.rs",
+          "line": 394,
+          "detail": "mem::transmute",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/discouraged.rs",
+          "line": 199,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "Transmute",
+          "file": "src/discouraged.rs",
+          "line": 199,
+          "detail": "mem::transmute",
           "scope": "shipped"
         },
         {
@@ -101210,50 +101238,22 @@
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeBlock",
-          "file": "src/parse.rs",
-          "line": 383,
-          "detail": "unsafe { .. }",
+          "kind": "UnsafeImpl",
+          "file": "src/thread.rs",
+          "line": 12,
+          "detail": "ThreadBound < T >",
           "scope": "shipped"
         },
         {
-          "kind": "Transmute",
-          "file": "src/parse.rs",
-          "line": 383,
-          "detail": "mem::transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/parse.rs",
-          "line": 394,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/parse.rs",
-          "line": 394,
-          "detail": "mem::transmute",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/discouraged.rs",
-          "line": 199,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "Transmute",
-          "file": "src/discouraged.rs",
-          "line": 199,
-          "detail": "mem::transmute",
+          "kind": "UnsafeImpl",
+          "file": "src/thread.rs",
+          "line": 18,
+          "detail": "ThreadBound < T >",
           "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-12-28T15:50:04.110376363+00:00"
+    "last_checked": "2026-12-31T14:01:18.710932358+00:00"
   },
   "tempfile": {
     "version": "3.27.0",
@@ -101370,16 +101370,30 @@
     "last_checked": "2026-07-31T15:03:41.218124+00:00"
   },
   "thiserror": {
-    "version": "2.0.27",
+    "version": "2.0.28",
     "report": {
       "name": "thiserror",
-      "version": "2.0.27",
+      "version": "2.0.28",
       "files_scanned": 8,
       "lines_scanned": 694,
       "dependencies": [
         "thiserror-impl"
       ],
       "signals": [
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/lib.rs",
+          "line": 291,
+          "detail": "include",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "build/probe.rs",
+          "line": 33,
+          "detail": "option_env",
+          "scope": "shipped"
+        },
         {
           "kind": "EnvRead",
           "file": "build.rs",
@@ -101472,20 +101486,6 @@
           "scope": "shipped"
         },
         {
-          "kind": "BuildTimeMacro",
-          "file": "build/probe.rs",
-          "line": 33,
-          "detail": "option_env",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/lib.rs",
-          "line": 291,
-          "detail": "include",
-          "scope": "shipped"
-        },
-        {
           "kind": "BuildScript",
           "file": "build.rs",
           "line": 0,
@@ -101494,15 +101494,15 @@
         }
       ]
     },
-    "last_checked": "2026-12-28T15:50:06.235117833+00:00"
+    "last_checked": "2026-12-31T14:01:20.740433137+00:00"
   },
   "thiserror-impl": {
-    "version": "2.0.27",
+    "version": "2.0.28",
     "report": {
       "name": "thiserror-impl",
-      "version": "2.0.27",
+      "version": "2.0.28",
       "files_scanned": 11,
-      "lines_scanned": 2490,
+      "lines_scanned": 2505,
       "dependencies": [
         "proc-macro2",
         "quote",
@@ -101519,7 +101519,7 @@
         }
       ]
     },
-    "last_checked": "2026-12-28T15:50:05.919104516+00:00"
+    "last_checked": "2026-12-31T14:01:20.408572926+00:00"
   },
   "time": {
     "version": "0.3.55",
