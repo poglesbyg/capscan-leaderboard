@@ -765,116 +765,74 @@
     "last_checked": "2026-08-04T08:40:29.675155031+00:00"
   },
   "anyhow": {
-    "version": "1.0.105",
+    "version": "1.0.106",
     "report": {
       "name": "anyhow",
-      "version": "1.0.105",
+      "version": "1.0.106",
       "files_scanned": 13,
-      "lines_scanned": 4122,
+      "lines_scanned": 4156,
       "dependencies": [],
       "signals": [
         {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 24,
-          "detail": "env::var_os",
+          "kind": "UnsafeBlock",
+          "file": "src/ensure.rs",
+          "line": 49,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 87,
-          "detail": "env::var_os",
+          "kind": "UnsafeBlock",
+          "file": "src/ensure.rs",
+          "line": 69,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 110,
-          "detail": "env::var_os",
+          "kind": "UnsafeImpl",
+          "file": "src/ptr.rs",
+          "line": 13,
+          "detail": "Own < T >",
           "scope": "shipped"
         },
         {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 112,
-          "detail": "env::var_os",
+          "kind": "UnsafeImpl",
+          "file": "src/ptr.rs",
+          "line": 15,
+          "detail": "Own < T >",
           "scope": "shipped"
         },
         {
-          "kind": "ProcessSpawn",
-          "file": "build.rs",
-          "line": 117,
-          "detail": "Command::new",
+          "kind": "UnsafeBlock",
+          "file": "src/ptr.rs",
+          "line": 45,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 135,
-          "detail": "env::var_os",
+          "kind": "UnsafeBlock",
+          "file": "src/ptr.rs",
+          "line": 120,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 140,
-          "detail": "env::var",
+          "kind": "UnsafeBlock",
+          "file": "src/ptr.rs",
+          "line": 170,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "FilesystemWrite",
-          "file": "build.rs",
-          "line": 156,
-          "detail": "fs::remove_dir_all",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "build.rs",
-          "line": 177,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "EnvRead",
-          "file": "build.rs",
-          "line": 187,
-          "detail": "env::var_os",
+          "kind": "UnsafeBlock",
+          "file": "src/ptr.rs",
+          "line": 176,
+          "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
           "file": "src/context.rs",
           "line": 157,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/nightly.rs",
-          "line": 39,
-          "detail": "option_env",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/fmt.rs",
-          "line": 11,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/fmt.rs",
-          "line": 21,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/fmt.rs",
-          "line": 48,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -1356,58 +1314,100 @@
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/ensure.rs",
-          "line": 49,
+          "file": "src/fmt.rs",
+          "line": 11,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/ensure.rs",
-          "line": 69,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ptr.rs",
-          "line": 13,
-          "detail": "Own < T >",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeImpl",
-          "file": "src/ptr.rs",
-          "line": 15,
-          "detail": "Own < T >",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/ptr.rs",
-          "line": 45,
+          "file": "src/fmt.rs",
+          "line": 21,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeBlock",
-          "file": "src/ptr.rs",
-          "line": 120,
+          "file": "src/fmt.rs",
+          "line": 48,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeBlock",
-          "file": "src/ptr.rs",
-          "line": 170,
-          "detail": "unsafe { .. }",
+          "kind": "BuildTimeMacro",
+          "file": "src/nightly.rs",
+          "line": 39,
+          "detail": "option_env",
           "scope": "shipped"
         },
         {
-          "kind": "UnsafeBlock",
-          "file": "src/ptr.rs",
-          "line": 176,
-          "detail": "unsafe { .. }",
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 24,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 87,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 110,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 112,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "build.rs",
+          "line": 117,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 135,
+          "detail": "env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 140,
+          "detail": "env::var",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "build.rs",
+          "line": 156,
+          "detail": "fs::remove_dir_all",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "build.rs",
+          "line": 177,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "EnvRead",
+          "file": "build.rs",
+          "line": 187,
+          "detail": "env::var_os",
           "scope": "shipped"
         },
         {
@@ -1419,7 +1419,7 @@
         }
       ]
     },
-    "last_checked": "2026-11-23T17:38:14.464173887+00:00"
+    "last_checked": "2027-01-01T14:40:59.805986993+00:00"
   },
   "autocfg": {
     "version": "1.5.2",
@@ -2902,12 +2902,12 @@
     "last_checked": "2026-11-18T15:18:14.806021+00:00"
   },
   "cc": {
-    "version": "1.16.0",
+    "version": "1.17.0",
     "report": {
       "name": "cc",
-      "version": "1.16.0",
+      "version": "1.17.0",
       "files_scanned": 19,
-      "lines_scanned": 12506,
+      "lines_scanned": 13138,
       "dependencies": [
         "find-msvc-tools",
         "jobserver",
@@ -2916,22 +2916,127 @@
       "signals": [
         {
           "kind": "ProcessSpawn",
-          "file": "src/build_env.rs",
-          "line": 236,
+          "file": "src/tool.rs",
+          "line": 223,
           "detail": "Command::new",
           "scope": "shipped"
         },
         {
           "kind": "ProcessSpawn",
-          "file": "src/build_env.rs",
-          "line": 255,
+          "file": "src/tool.rs",
+          "line": 265,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/tool.rs",
+          "line": 319,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/tool.rs",
+          "line": 352,
           "detail": "Command::new",
           "scope": "shipped"
         },
         {
           "kind": "ProcessSpawn",
-          "file": "src/build_env.rs",
-          "line": 313,
+          "file": "src/tool.rs",
+          "line": 374,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "BuildTimeMacro",
+          "file": "src/tool.rs",
+          "line": 489,
+          "detail": "include_bytes",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/tool.rs",
+          "line": 621,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/tool.rs",
+          "line": 625,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/lib.rs",
+          "line": 2244,
+          "detail": "fs::File::create",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/lib.rs",
+          "line": 4413,
+          "detail": "fs::remove_file",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/lib.rs",
+          "line": 4540,
+          "detail": "fs::remove_file",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/lib.rs",
+          "line": 4633,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/lib.rs",
+          "line": 4776,
+          "detail": "fs::write",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/lib.rs",
+          "line": 4873,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/lib.rs",
+          "line": 5559,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/lib.rs",
+          "line": 5638,
+          "detail": "Command::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/lib.rs",
+          "line": 6984,
+          "detail": "fs::write",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/lib.rs",
+          "line": 6998,
           "detail": "Command::new",
           "scope": "shipped"
         },
@@ -3125,136 +3230,24 @@
           "scope": "shipped"
         },
         {
-          "kind": "FilesystemWrite",
-          "file": "src/lib.rs",
-          "line": 2212,
-          "detail": "fs::File::create",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/lib.rs",
-          "line": 4216,
-          "detail": "fs::remove_file",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/lib.rs",
-          "line": 4329,
-          "detail": "fs::remove_file",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/lib.rs",
-          "line": 4523,
-          "detail": "fs::write",
-          "scope": "shipped"
-        },
-        {
           "kind": "ProcessSpawn",
-          "file": "src/lib.rs",
-          "line": 4620,
+          "file": "src/build_env.rs",
+          "line": 236,
           "detail": "Command::new",
           "scope": "shipped"
         },
         {
           "kind": "ProcessSpawn",
-          "file": "src/lib.rs",
-          "line": 5304,
+          "file": "src/build_env.rs",
+          "line": 255,
           "detail": "Command::new",
           "scope": "shipped"
         },
         {
           "kind": "ProcessSpawn",
-          "file": "src/lib.rs",
-          "line": 5383,
+          "file": "src/build_env.rs",
+          "line": 313,
           "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/lib.rs",
-          "line": 6652,
-          "detail": "fs::write",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/lib.rs",
-          "line": 6666,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/tool.rs",
-          "line": 218,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/tool.rs",
-          "line": 259,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/tool.rs",
-          "line": 299,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/tool.rs",
-          "line": 308,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/tool.rs",
-          "line": 327,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "BuildTimeMacro",
-          "file": "src/tool.rs",
-          "line": 439,
-          "detail": "include_bytes",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/tool.rs",
-          "line": 571,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "src/tool.rs",
-          "line": 575,
-          "detail": "Command::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/tempfile.rs",
-          "line": 26,
-          "detail": "OpenOptions::new",
-          "scope": "shipped"
-        },
-        {
-          "kind": "FilesystemWrite",
-          "file": "src/tempfile.rs",
-          "line": 87,
-          "detail": "remove_file",
           "scope": "shipped"
         },
         {
@@ -3314,6 +3307,20 @@
           "scope": "shipped"
         },
         {
+          "kind": "FilesystemWrite",
+          "file": "src/tempfile.rs",
+          "line": 26,
+          "detail": "OpenOptions::new",
+          "scope": "shipped"
+        },
+        {
+          "kind": "FilesystemWrite",
+          "file": "src/tempfile.rs",
+          "line": 87,
+          "detail": "remove_file",
+          "scope": "shipped"
+        },
+        {
           "kind": "ProcessSpawn",
           "file": "src/logger.rs",
           "line": 211,
@@ -3323,13 +3330,20 @@
         {
           "kind": "EnvRead",
           "file": "src/command_helpers.rs",
-          "line": 57,
+          "line": 73,
           "detail": "std::env::var_os",
+          "scope": "shipped"
+        },
+        {
+          "kind": "ProcessSpawn",
+          "file": "src/command_helpers.rs",
+          "line": 916,
+          "detail": "Command::new",
           "scope": "shipped"
         }
       ]
     },
-    "last_checked": "2026-12-25T13:16:54.298064701+00:00"
+    "last_checked": "2027-01-01T14:40:52.590784498+00:00"
   },
   "cfg-if": {
     "version": "1.0.5",
@@ -97217,10 +97231,10 @@
     "last_checked": "2026-12-11T23:00:10.671711772+00:00"
   },
   "ryu": {
-    "version": "1.0.23",
+    "version": "1.0.24",
     "report": {
       "name": "ryu",
-      "version": "1.0.23",
+      "version": "1.0.24",
       "files_scanned": 17,
       "lines_scanned": 2763,
       "dependencies": [
@@ -97229,37 +97243,9 @@
       "signals": [
         {
           "kind": "UnsafeBlock",
-          "file": "src/s2d.rs",
-          "line": 31,
+          "file": "src/s2f.rs",
+          "line": 33,
           "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/s2d.rs",
-          "line": 144,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/s2d.rs",
-          "line": 169,
-          "detail": "unsafe { .. }",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/d2s_small_table.rs",
-          "line": 99,
-          "detail": "compute_pow5",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/d2s_small_table.rs",
-          "line": 122,
-          "detail": "compute_inv_pow5",
           "scope": "shipped"
         },
         {
@@ -97287,6 +97273,76 @@
           "kind": "UnsafeBlock",
           "file": "src/f2s_intrinsics.rs",
           "line": 111,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/pretty/mantissa.rs",
+          "line": 4,
+          "detail": "write_mantissa_long",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/pretty/mantissa.rs",
+          "line": 27,
+          "detail": "write_mantissa",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/pretty/mod.rs",
+          "line": 13,
+          "detail": "format64",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/pretty/mod.rs",
+          "line": 120,
+          "detail": "format32",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/pretty/exponent.rs",
+          "line": 4,
+          "detail": "write_exponent3",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/pretty/exponent.rs",
+          "line": 30,
+          "detail": "write_exponent2",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeFn",
+          "file": "src/d2s_intrinsics.rs",
+          "line": 77,
+          "detail": "mul_shift_all_64",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/s2d.rs",
+          "line": 31,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/s2d.rs",
+          "line": 144,
+          "detail": "unsafe { .. }",
+          "scope": "shipped"
+        },
+        {
+          "kind": "UnsafeBlock",
+          "file": "src/s2d.rs",
+          "line": 169,
           "detail": "unsafe { .. }",
           "scope": "shipped"
         },
@@ -97334,58 +97390,16 @@
         },
         {
           "kind": "UnsafeFn",
-          "file": "src/d2s_intrinsics.rs",
-          "line": 77,
-          "detail": "mul_shift_all_64",
+          "file": "src/d2s_small_table.rs",
+          "line": 99,
+          "detail": "compute_pow5",
           "scope": "shipped"
         },
         {
           "kind": "UnsafeFn",
-          "file": "src/pretty/mantissa.rs",
-          "line": 4,
-          "detail": "write_mantissa_long",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/pretty/mantissa.rs",
-          "line": 27,
-          "detail": "write_mantissa",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/pretty/mod.rs",
-          "line": 13,
-          "detail": "format64",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/pretty/mod.rs",
-          "line": 120,
-          "detail": "format32",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/pretty/exponent.rs",
-          "line": 4,
-          "detail": "write_exponent3",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeFn",
-          "file": "src/pretty/exponent.rs",
-          "line": 30,
-          "detail": "write_exponent2",
-          "scope": "shipped"
-        },
-        {
-          "kind": "UnsafeBlock",
-          "file": "src/s2f.rs",
-          "line": 33,
-          "detail": "unsafe { .. }",
+          "file": "src/d2s_small_table.rs",
+          "line": 122,
+          "detail": "compute_inv_pow5",
           "scope": "shipped"
         },
         {
@@ -97397,7 +97411,7 @@
         }
       ]
     },
-    "last_checked": "2026-07-31T15:03:10.082961+00:00"
+    "last_checked": "2027-01-01T14:40:53.961400590+00:00"
   },
   "scopeguard": {
     "version": "1.2.0",
@@ -100987,12 +101001,12 @@
     "last_checked": "2026-07-31T15:03:13.384272+00:00"
   },
   "syn": {
-    "version": "3.0.14",
+    "version": "3.0.15",
     "report": {
       "name": "syn",
-      "version": "3.0.14",
+      "version": "3.0.15",
       "files_scanned": 55,
-      "lines_scanned": 51907,
+      "lines_scanned": 51961,
       "dependencies": [
         "proc-macro2",
         "quote",
@@ -101253,7 +101267,7 @@
         }
       ]
     },
-    "last_checked": "2026-12-31T14:01:18.710932358+00:00"
+    "last_checked": "2027-01-01T14:40:46.080517664+00:00"
   },
   "tempfile": {
     "version": "3.27.0",
@@ -101370,12 +101384,12 @@
     "last_checked": "2026-07-31T15:03:41.218124+00:00"
   },
   "thiserror": {
-    "version": "2.0.28",
+    "version": "2.0.30",
     "report": {
       "name": "thiserror",
-      "version": "2.0.28",
+      "version": "2.0.30",
       "files_scanned": 8,
-      "lines_scanned": 694,
+      "lines_scanned": 665,
       "dependencies": [
         "thiserror-impl"
       ],
@@ -101397,91 +101411,84 @@
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 25,
+          "line": 24,
           "detail": "env::var_os",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 26,
+          "line": 25,
           "detail": "env::var",
           "scope": "shipped"
         },
         {
           "kind": "FilesystemWrite",
           "file": "build.rs",
-          "line": 28,
+          "line": 27,
           "detail": "fs::write",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 38,
+          "line": 37,
           "detail": "env::var_os",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 92,
+          "line": 74,
           "detail": "env::var_os",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 115,
+          "line": 97,
           "detail": "env::var_os",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 117,
+          "line": 99,
           "detail": "env::var_os",
           "scope": "shipped"
         },
         {
           "kind": "ProcessSpawn",
           "file": "build.rs",
-          "line": 122,
+          "line": 104,
           "detail": "Command::new",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 139,
+          "line": 121,
           "detail": "env::var_os",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 144,
+          "line": 126,
           "detail": "env::var",
           "scope": "shipped"
         },
         {
           "kind": "FilesystemWrite",
           "file": "build.rs",
-          "line": 160,
+          "line": 142,
           "detail": "fs::remove_dir_all",
-          "scope": "shipped"
-        },
-        {
-          "kind": "ProcessSpawn",
-          "file": "build.rs",
-          "line": 181,
-          "detail": "Command::new",
           "scope": "shipped"
         },
         {
           "kind": "EnvRead",
           "file": "build.rs",
-          "line": 191,
+          "line": 162,
           "detail": "env::var_os",
           "scope": "shipped"
         },
@@ -101494,15 +101501,15 @@
         }
       ]
     },
-    "last_checked": "2026-12-31T14:01:20.740433137+00:00"
+    "last_checked": "2027-01-01T14:40:49.583389961+00:00"
   },
   "thiserror-impl": {
-    "version": "2.0.28",
+    "version": "2.0.30",
     "report": {
       "name": "thiserror-impl",
-      "version": "2.0.28",
+      "version": "2.0.30",
       "files_scanned": 11,
-      "lines_scanned": 2505,
+      "lines_scanned": 2564,
       "dependencies": [
         "proc-macro2",
         "quote",
@@ -101519,7 +101526,7 @@
         }
       ]
     },
-    "last_checked": "2026-12-31T14:01:20.408572926+00:00"
+    "last_checked": "2027-01-01T14:40:49.033676279+00:00"
   },
   "time": {
     "version": "0.3.55",
