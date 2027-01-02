@@ -4,7 +4,21 @@
   <link href="https://poglesbyg.github.io/capscan-leaderboard/"/>
   <link href="https://poglesbyg.github.io/capscan-leaderboard/feed.xml" rel="self"/>
   <id>https://poglesbyg.github.io/capscan-leaderboard/</id>
-  <updated>2027-01-01T14:41:07.492721688+00:00</updated>
+  <updated>2027-01-02T13:14:09.159500557+00:00</updated>
+  <entry>
+    <title>thiserror: 2.0.30 -&gt; 2.0.32 (none severity)</title>
+    <link href="https://crates.io/crates/thiserror"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#thiserror-2.0.32-2027-01-02T13:13:55.584136690+00:00</id>
+    <updated>2027-01-02T13:13:55.584136690+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
+  <entry>
+    <title>thiserror-impl: 2.0.30 -&gt; 2.0.32 (none severity)</title>
+    <link href="https://crates.io/crates/thiserror-impl"/>
+    <id>https://poglesbyg.github.io/capscan-leaderboard/#thiserror-impl-2.0.32-2027-01-02T13:13:54.003275580+00:00</id>
+    <updated>2027-01-02T13:13:54.003275580+00:00</updated>
+    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
+  </entry>
   <entry>
     <title>anyhow: 1.0.105 -&gt; 1.0.106 (none severity)</title>
     <link href="https://crates.io/crates/anyhow"/>
@@ -340,19 +354,5 @@
     <id>https://poglesbyg.github.io/capscan-leaderboard/#serde_json-1.0.157-2026-12-07T18:45:15.054457855+00:00</id>
     <updated>2026-12-07T18:45:15.054457855+00:00</updated>
     <summary>+3 / -0 signal(s). Worst new severity: medium.</summary>
-  </entry>
-  <entry>
-    <title>getrandom: 0.4.3 -&gt; 0.4.4 (none severity)</title>
-    <link href="https://crates.io/crates/getrandom"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#getrandom-0.4.4-2026-12-07T18:45:11.769131342+00:00</id>
-    <updated>2026-12-07T18:45:11.769131342+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
-  </entry>
-  <entry>
-    <title>memchr: 2.8.3 -&gt; 2.8.4 (none severity)</title>
-    <link href="https://crates.io/crates/memchr"/>
-    <id>https://poglesbyg.github.io/capscan-leaderboard/#memchr-2.8.4-2026-12-06T15:23:19.561905074+00:00</id>
-    <updated>2026-12-06T15:23:19.561905074+00:00</updated>
-    <summary>+0 / -0 signal(s). Worst new severity: none.</summary>
   </entry>
 </feed>

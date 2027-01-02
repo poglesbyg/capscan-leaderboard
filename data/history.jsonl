@@ -197,3 +197,5 @@
 {"name":"cc","old_version":"1.16.0","new_version":"1.17.0","checked_at":"2027-01-01T14:40:52.590776535+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"ryu","old_version":"1.0.23","new_version":"1.0.24","checked_at":"2027-01-01T14:40:53.961392960+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
 {"name":"anyhow","old_version":"1.0.105","new_version":"1.0.106","checked_at":"2027-01-01T14:40:59.805977465+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"thiserror-impl","old_version":"2.0.30","new_version":"2.0.32","checked_at":"2027-01-02T13:13:54.003275580+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
+{"name":"thiserror","old_version":"2.0.30","new_version":"2.0.32","checked_at":"2027-01-02T13:13:55.584136690+00:00","worst_severity":null,"added_signals":0,"removed_signals":0,"added_dependencies":[],"removed_dependencies":[]}
